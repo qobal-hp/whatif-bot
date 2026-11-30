@@ -1,0 +1,3385 @@
+{
+ "title": "Karma Tales - SOLD",
+ "voices": {
+  "NARRATOR": "Brian",
+  "HELEN": "id:XHyGEEXDSpWQ3Yc8VlsJ",
+  "CLAIRE": "Sarah",
+  "NATE": "Eric",
+  "MARA": "Matilda",
+  "DOT": "Matilda",
+  "LUIS": "Roger",
+  "JO": "Laura",
+  "AARON": "Will",
+  "ELLA": "Laura",
+  "YOUNG BUYER": "Will",
+  "WOMAN": "Sarah",
+  "MAN": "Bill",
+  "ARMCHAIR BUYER": "Laura"
+ },
+ "cast": {
+  "helen": "karma/cast/sold/helen.jpg",
+  "claire": "karma/cast/sold/claire.jpg",
+  "nate": "karma/cast/sold/nate.jpg",
+  "mara": "karma/cast/sold/mara.jpg",
+  "dot": "karma/cast/sold/dot.jpg",
+  "luis": "karma/cast/sold/luis.jpg",
+  "jo": "karma/cast/sold/jo.jpg",
+  "aaron": "karma/cast/sold/aaron.jpg",
+  "ella": "karma/cast/sold/ella.jpg"
+ },
+ "portraits": {
+  "mara": "Photorealistic 35mm film portrait, head and shoulders, soft natural window light, plain muted background, present day, a 55-year-old American woman with short sandy-grey hair, small visible hearing aids, reading glasses on a cord, blue cardigan, blunt curious expression.",
+  "dot": "Photorealistic 35mm film portrait, head and shoulders, soft natural window light, plain muted background, present day, a 65-year-old American woman, soft white curls, round kind face, pink cheeks, floral blouse under a quilted vest, embarrassed gentle eyes.",
+  "luis": "Photorealistic 35mm film portrait, head and shoulders, soft natural window light, plain muted background, present day, a 46-year-old Mexican-American man, short black hair greying at the temples, trimmed moustache, navy moving-company polo shirt, practical polite face.",
+  "jo": "Photorealistic 35mm film portrait, head and shoulders, soft natural window light, plain muted background, present day, a 54-year-old American woman, straight dark bob with grey streaks, charcoal blazer over a black turtleneck, firm untheatrical expression.",
+  "aaron": "Photorealistic 35mm film portrait, head and shoulders, soft natural window light, plain muted background, present day, a 38-year-old American man, baseball cap, short brown beard, grey hoodie, friendly honest face.",
+  "ella": "Photorealistic 35mm film portrait, head and shoulders, soft natural window light, plain muted background, present day, a 10-year-old American girl, light brown hair in two braids, freckles, yellow raincoat, serious curious eyes."
+ },
+ "looks": {
+  "helen": "Helen (the 61-year-old woman from her reference photo: wavy grey bob, plum hooded jacket, cream sweater, turquoise ring)",
+  "claire": "Claire (the 37-year-old woman from her reference photo: auburn shoulder-length hair, dark green blouse)",
+  "nate": "Nate (the 41-year-old man from his reference photo: dark curly hair, beard, rust canvas jacket, navy shirt)",
+  "mara": "Mara (the woman from her reference photo: short sandy-grey hair, blue cardigan)",
+  "dot": "Dot (the elderly woman from her reference photo: white curls, quilted vest)",
+  "luis": "Luis (the man from his reference photo: navy moving-company polo)",
+  "jo": "Jo (the woman from her reference photo: dark bob, charcoal blazer)",
+  "aaron": "Aaron (the man from his reference photo: baseball cap, grey hoodie)",
+  "ella": "Ella (the girl from her reference photo: braids, yellow raincoat)"
+ },
+ "style": "Photorealistic still from a prestige American family drama film, shot on 35mm, warm cinematic lighting, shallow depth of field, natural skin texture, wide 16:9 frame. Keep every person's face, hair and clothes exactly consistent with their reference photo. No text, no captions, no readable writing, no watermark. ",
+ "resolution": "2K",
+ "music": [
+  [
+   "t001",
+   "tension"
+  ],
+  [
+   "t012",
+   "wonder"
+  ],
+  [
+   "t025",
+   "tension"
+  ],
+  [
+   "t038",
+   "wonder"
+  ],
+  [
+   "t049",
+   "tension"
+  ],
+  [
+   "t057",
+   "wonder"
+  ],
+  [
+   "t064",
+   "tension"
+  ],
+  [
+   "t074",
+   "wonder"
+  ],
+  [
+   "t086",
+   "wonder"
+  ]
+ ],
+ "places": {},
+ "ambiences": {
+  "house": [
+   "Quiet suburban house interior during an estate sale, distant murmurs, floorboards, a clock ticking softly",
+   0.06
+  ],
+  "rain": [
+   "Steady rain off a leaking gutter onto a wooden porch, quiet street",
+   0.08
+  ],
+  "kitchen": [
+   "Quiet kitchen room tone, refrigerator hum, a clock ticking",
+   0.05
+  ]
+ },
+ "ambience": [
+  [
+   "t001",
+   "house"
+  ],
+  [
+   "t012",
+   "kitchen"
+  ],
+  [
+   "t017",
+   "house"
+  ],
+  [
+   "t038",
+   "rain"
+  ],
+  [
+   "t041",
+   "kitchen"
+  ],
+  [
+   "t057",
+   "house"
+  ],
+  [
+   "t081",
+   "kitchen"
+  ]
+ ],
+ "tail": 3.0,
+ "captions": false,
+ "scenes": [
+  {
+   "id": "t001",
+   "lines": [
+    [
+     "NARRATOR",
+     "Keys touch the lock. The front door is already open. A shop bell rings from inside Helen's house."
+    ]
+   ],
+   "chars": [
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/01.jpg",
+   "image": "",
+   "motion": "Slow push in from the doorway as Helen stops with her suitcase, the buyer in the blue cardigan turns with the sweater, the memorial photo with black ribbon in the background",
+   "motion_seconds": 5,
+   "sfx": [
+    [
+     "Keys in a front door lock, the door swings open, a small shop bell rings inside a quiet house",
+     3.0,
+     0.35,
+     "start"
+    ]
+   ]
+  },
+  {
+   "id": "t002",
+   "lines": [
+    [
+     "MARA",
+     "[warmly] She must've loved this sweater. The sleeves are worn right through."
+    ]
+   ],
+   "chars": [
+    "mara"
+   ],
+   "place": "",
+   "image": "",
+   "file": "karma/sold/frames/05.jpg",
+   "motion": "Slow push in on Helen's face as she stares at her own framed memorial portrait with a black ribbon, her hand tightening on the frame",
+   "motion_seconds": 5
+  },
+  {
+   "id": "t003",
+   "lines": [
+    [
+     "HELEN",
+     "[still holding her suitcase] I do. That's why I keep wearing it."
+    ]
+   ],
+   "chars": [
+    "helen"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen speaks, emotional and intimate. Restrained, realistic emotion."
+  },
+  {
+   "id": "t004",
+   "lines": [
+    [
+     "NARRATOR",
+     "Someone sets a china cup down. Helen sees her photograph beside a black ribbon."
+    ]
+   ],
+   "chars": [
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Someone sets a china cup down. Restrained, realistic emotion."
+  },
+  {
+   "id": "t005",
+   "lines": [
+    [
+     "CLAIRE",
+     "[bright, too quickly] Mom. You said you'd be back on Sunday."
+    ]
+   ],
+   "chars": [
+    "claire"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire speaks, emotional and intimate. Restrained, realistic emotion."
+  },
+  {
+   "id": "t006",
+   "lines": [
+    [
+     "HELEN",
+     "[eyes on the photograph] When exactly did I die?"
+    ]
+   ],
+   "chars": [
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen speaks, emotional and intimate. Restrained, realistic emotion."
+  },
+  {
+   "id": "t007",
+   "lines": [
+    [
+     "CLAIRE",
+     "[smile audible] Everybody, give us one family moment. The kitchen's still open if you want coffee."
+    ],
+    [
+     "MARA",
+     "Would you like your sweater back?"
+    ],
+    [
+     "HELEN",
+     "Yes, please."
+    ],
+    [
+     "NARRATOR",
+     "A zipper catches. Mara takes her time with it. Nobody moves toward the coffee."
+    ],
+    [
+     "CLAIRE",
+     "[soft, urgent] You could've called from the airport."
+    ],
+    [
+     "HELEN",
+     "I called from the curb. You texted me to use the side door."
+    ],
+    [
+     "CLAIRE",
+     "The front hall was busy."
+    ],
+    [
+     "HELEN",
+     "I can see that. Where's your coat?"
+    ],
+    [
+     "CLAIRE",
+     "What?"
+    ],
+    [
+     "HELEN",
+     "You always put your coat on my hook. There's a price on the hook."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "mara",
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/02.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t008",
+   "lines": [
+    [
+     "NARRATOR",
+     "A sticker peels. Claire crumples it."
+    ],
+    [
+     "CLAIRE",
+     "I was going to have all this cleared up by tonight. I had Sunday written down."
+    ],
+    [
+     "HELEN",
+     "It is Sunday."
+    ],
+    [
+     "CLAIRE",
+     "You said Sunday night."
+    ],
+    [
+     "HELEN",
+     "Did you think the plane was going to drop me directly into bed?"
+    ],
+    [
+     "NARRATOR",
+     "No one laughs. Claire scans the people in the room."
+    ],
+    [
+     "CLAIRE",
+     "[performing recovery] Mom and I talked about downsizing. She's still deciding about some of the personal things. If you already paid for something and it has a yellow tag, just check with me before you leave."
+    ],
+    [
+     "HELEN",
+     "[clear] If you paid for anything, please keep your receipt."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: A sticker peels. Restrained, realistic emotion."
+  },
+  {
+   "id": "t009",
+   "lines": [
+    [
+     "NARRATOR",
+     "The beep of a reversing truck. Luis appears with a clipboard."
+    ],
+    [
+     "LUIS",
+     "Claire? We're ready for the upstairs. Is the bed coming apart or going out whole?"
+    ],
+    [
+     "HELEN",
+     "Whose bed?"
+    ],
+    [
+     "LUIS",
+     "Queen, brass headboard. Address on the second page."
+    ],
+    [
+     "HELEN",
+     "That's my bed. I slept in it the night before I left."
+    ],
+    [
+     "LUIS",
+     "[turning the page] Oh. Are you Mrs. Mercer?"
+    ],
+    [
+     "CLAIRE",
+     "Luis, give me a second."
+    ],
+    [
+     "LUIS",
+     "Sure. I just need to know which of these two orders to do first."
+    ]
+   ],
+   "chars": [
+    "luis",
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The beep of a reversing truck. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t010",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen takes the clipboard when he offers it."
+    ],
+    [
+     "HELEN",
+     "[reading] Bed. Nightstand. Dresser. Wardrobe. Where does the second order go?"
+    ],
+    [
+     "LUIS",
+     "The buyer took measurements already. The pantry door can go when the small truck gets here."
+    ],
+    [
+     "HELEN",
+     "There's nothing unusual about my pantry door."
+    ],
+    [
+     "LUIS",
+     "He said he wanted the side with the pencil marks."
+    ],
+    [
+     "NARRATOR",
+     "Helen turns the receipt over. The buyer's name is Nathan Mercer."
+    ],
+    [
+     "CLAIRE",
+     "[barely above a whisper] Mom, don't call him yet."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "luis",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen takes the clipboard when he offers it. Restrained, realistic emotion."
+  },
+  {
+   "id": "t011",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen looks up. For the first time, Claire looks genuinely scared."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks up. Restrained, realistic emotion."
+  },
+  {
+   "id": "t012",
+   "lines": [
+    [
+     "NARRATOR",
+     "The kitchen. Six banker's boxes stand beside the refrigerator. Helen lifts the first lid."
+    ],
+    [
+     "HELEN",
+     "School. Taxes. Sewing. Keep. Keep. Keep. Who decided what I get to keep?"
+    ],
+    [
+     "CLAIRE",
+     "I left the lids off in case I missed something."
+    ],
+    [
+     "HELEN",
+     "Where's my kettle?"
+    ],
+    [
+     "CLAIRE",
+     "Mom, please sit down a minute."
+    ],
+    [
+     "HELEN",
+     "I can make tea standing up."
+    ],
+    [
+     "NARRATOR",
+     "Helen finds its empty outline on the counter. Claire pulls out a stool. Helen remains standing."
+    ],
+    [
+     "CLAIRE",
+     "You told me you wanted to do something about the house."
+    ],
+    [
+     "HELEN",
+     "The gutter. I wanted to do something about the gutter."
+    ],
+    [
+     "CLAIRE",
+     "You said you couldn't keep up with it."
+    ],
+    [
+     "HELEN",
+     "I was talking about leaves."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/03.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t013",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire runs her palms down her blouse. Through the door, Luis tells the crew to leave the mattress where it is."
+    ],
+    [
+     "HELEN",
+     "Your brother wants a door from a house he hasn't been in for seven years. Why?"
+    ],
+    [
+     "CLAIRE",
+     "He saw the photos online."
+    ],
+    [
+     "HELEN",
+     "Which photos?"
+    ],
+    [
+     "CLAIRE",
+     "The listing. People need to see what they're buying."
+    ],
+    [
+     "HELEN",
+     "He didn't see the photo of me with the ribbon?"
+    ],
+    [
+     "NARRATOR",
+     "Claire takes a breath and holds it."
+    ],
+    [
+     "HELEN",
+     "Claire. You always answer the easy half of the question. I'm asking the other half."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "luis",
+    "helen"
+   ],
+   "place": "",
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire runs her palms down her blouse. Restrained, realistic emotion."
+  },
+  {
+   "id": "t014",
+   "lines": [
+    [
+     "NARRATOR",
+     "Dot knocks once, then peeks into the kitchen."
+    ],
+    [
+     "DOT",
+     "[uneasy] I picked up your mail. I figured you'd look for it first."
+    ],
+    [
+     "HELEN",
+     "My mail was the seventh thing I looked for. You're doing pretty well today."
+    ],
+    [
+     "DOT",
+     "Can I come in?"
+    ],
+    [
+     "HELEN",
+     "Yes."
+    ],
+    [
+     "NARRATOR",
+     "Dot puts three envelopes beside the boxes, carefully preserving their order."
+    ],
+    [
+     "DOT",
+     "She told me you wanted a sale while you were gone. She said if you watched people walk off with your stuff you'd change your mind."
+    ],
+    [
+     "HELEN",
+     "Did she tell everybody that?"
+    ],
+    [
+     "DOT",
+     "She told me that. I showed up this morning and saw the photograph. I asked what the ribbon was about. She said it was for your husband."
+    ],
+    [
+     "HELEN",
+     "It's my photograph."
+    ]
+   ],
+   "chars": [
+    "dot",
+    "helen"
+   ],
+   "place": "",
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Dot knocks once, then peeks into the kitchen. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t015",
+   "lines": [
+    [
+     "DOT",
+     "I know. I kept thinking somebody would say something. I should've said it."
+    ],
+    [
+     "HELEN",
+     "[gentler] Show me what you saw online."
+    ],
+    [
+     "NARRATOR",
+     "Dot opens the listing on her phone."
+    ],
+    [
+     "DOT",
+     "Here. Estate of Helen Mercer. Whole-house sale. Cash and card accepted. Everything must go by five. There's a picture of the door and one of your dresser drawers open."
+    ],
+    [
+     "NARRATOR",
+     "Helen takes the phone."
+    ],
+    [
+     "HELEN",
+     "That's my father's watch."
+    ],
+    [
+     "DOT",
+     "Was that in the top drawer?"
+    ],
+    [
+     "HELEN",
+     "Every night since I got it back from the hospital."
+    ]
+   ],
+   "chars": [
+    "dot",
+    "helen"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Dot opens the listing on her phone. Restrained, realistic emotion."
+  },
+  {
+   "id": "t016",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire looks toward the living room."
+    ],
+    [
+     "HELEN",
+     "Which person is wearing it?"
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire looks toward the living room. Restrained, realistic emotion."
+  },
+  {
+   "id": "t017",
+   "lines": [
+    [
+     "NARRATOR",
+     "Back in the living room. Mara stands beside the cash table with the sweater folded over one arm."
+    ],
+    [
+     "MARA",
+     "A man bought the watch ten minutes ago. I heard him ask if it ran."
+    ],
+    [
+     "HELEN",
+     "Did you see where he went?"
+    ],
+    [
+     "MARA",
+     "Through the front. Baseball cap. Had a little girl with him."
+    ],
+    [
+     "CLAIRE",
+     "I can find his name. I kept notes on the auction items."
+    ],
+    [
+     "HELEN",
+     "You sold it at auction?"
+    ],
+    [
+     "CLAIRE",
+     "Two people wanted it."
+    ],
+    [
+     "HELEN",
+     "That's a question I didn't need answered."
+    ]
+   ],
+   "chars": [
+    "mara",
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/04.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t018",
+   "lines": [
+    [
+     "NARRATOR",
+     "Mara puts the sweater on the table."
+    ],
+    [
+     "MARA",
+     "I paid ten for this. Can I have my ten back?"
+    ],
+    [
+     "NARRATOR",
+     "Claire reaches for the cash tin. It's almost empty."
+    ],
+    [
+     "CLAIRE",
+     "Do you want to wait while I check the payment?"
+    ],
+    [
+     "MARA",
+     "I gave you a ten. You put it in the tin."
+    ],
+    [
+     "NARRATOR",
+     "Claire finds a five and five singles. She holds them out. A young couple watches from the doorway with a lamp."
+    ],
+    [
+     "HELEN",
+     "Did you two pay already?"
+    ],
+    [
+     "YOUNG BUYER",
+     "We put a deposit on the chairs. She said we could come back with a car."
+    ],
+    [
+     "HELEN",
+     "Please bring the receipt when you come back."
+    ],
+    [
+     "CLAIRE",
+     "[under her breath] Can you stop saying that?"
+    ],
+    [
+     "HELEN",
+     "No."
+    ]
+   ],
+   "chars": [
+    "mara",
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Mara puts the sweater on the table. Restrained, realistic emotion."
+  },
+  {
+   "id": "t019",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire looks down at the emptied tin."
+    ],
+    [
+     "MARA",
+     "[quietly, to Helen] My sister's ten years younger than me. She told everyone I wanted the small room at Thanksgiving because I \u201cdon't like a lot of noise.\u201d I'd asked her to speak up at dinner. Sometimes people really like how it sounds when they're the ones explaining you."
+    ],
+    [
+     "NARRATOR",
+     "Helen looks at her enough to let her know she heard."
+    ],
+    [
+     "NARRATOR",
+     "A woman tries to take a key from a little key rack next to the cash table. Helen notices the yellow sticker on it."
+    ],
+    [
+     "HELEN",
+     "Did she sell you the rack or the keys?"
+    ],
+    [
+     "WOMAN",
+     "She said I could take the whole thing."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "mara",
+    "helen"
+   ],
+   "place": "",
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire looks down at the emptied tin. Restrained, realistic emotion."
+  },
+  {
+   "id": "t020",
+   "lines": [
+    [
+     "HELEN",
+     "The big one opens the back door. The green one is Dot's. Which one were you hoping would open something?"
+    ],
+    [
+     "WOMAN",
+     "[sheepish] None of them. My husband does those little framed things where he glues old keys to wood."
+    ],
+    [
+     "HELEN",
+     "Is he any good?"
+    ],
+    [
+     "WOMAN",
+     "He's getting better."
+    ],
+    [
+     "NARRATOR",
+     "Helen takes the two keys down. She hands over the rack after Claire confirms the price and Helen agrees."
+    ],
+    [
+     "HELEN",
+     "That little copper one opened a suitcase that hasn't closed since 1988. He can glue that one to whatever he wants."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "dot",
+    "claire"
+   ],
+   "place": "",
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen takes the two keys down. Restrained, realistic emotion."
+  },
+  {
+   "id": "t021",
+   "lines": [
+    [
+     "NARRATOR",
+     "The woman smiles. Helen waits until she's gone to speak to Claire."
+    ],
+    [
+     "HELEN",
+     "I want to see every bag before it leaves."
+    ],
+    [
+     "CLAIRE",
+     "They're going to think I stole from them."
+    ],
+    [
+     "HELEN",
+     "One of them almost went home with keys to two houses. You can tell her why I asked."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The woman smiles. Restrained, realistic emotion."
+  },
+  {
+   "id": "t022",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire scrolls through her phone. Helen waits."
+    ],
+    [
+     "CLAIRE",
+     "Here. First name Aaron. That number is probably his."
+    ],
+    [
+     "HELEN",
+     "Call him while I'm standing here."
+    ],
+    [
+     "CLAIRE",
+     "[into phone, professional] Hi, Aaron. This is Claire from the estate sale. The owner of the watch is here. There was a misunderstanding."
+    ],
+    [
+     "AARON",
+     "The owner? I thought it belonged to your mom."
+    ],
+    [
+     "NARRATOR",
+     "Claire looks up at Helen."
+    ],
+    [
+     "CLAIRE",
+     "It does. She's here with me."
+    ],
+    [
+     "HELEN",
+     "Ask him if I could speak to him."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "aaron"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire scrolls through her phone. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t023",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire hands her the phone."
+    ],
+    [
+     "HELEN",
+     "I'm Helen. The watch belonged to my dad. I can give you your money back. I'd like to see if we can work something out."
+    ],
+    [
+     "AARON",
+     "I gave it to my daughter. She's got it on. It's the first thing she's bought with her lemonade money that wasn't lunch."
+    ],
+    [
+     "NARRATOR",
+     "Helen sits. She watches Claire pick up a price sticker and stick it to her own thumb."
+    ],
+    [
+     "HELEN",
+     "Bring her if you can. I'll tell her about him if she wants to hear."
+    ],
+    [
+     "AARON",
+     "We're still near you. Give us a little while."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen",
+    "aaron"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire hands her the phone. Restrained, realistic emotion."
+  },
+  {
+   "id": "t024",
+   "lines": [
+    [
+     "NARRATOR",
+     "The call ends."
+    ],
+    [
+     "CLAIRE",
+     "I'll give the kid more than she spent."
+    ],
+    [
+     "HELEN",
+     "Let her tell me what she wants."
+    ],
+    [
+     "CLAIRE",
+     "She's a kid."
+    ],
+    [
+     "HELEN",
+     "I can hear her fine."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The call ends. Restrained, realistic emotion."
+  },
+  {
+   "id": "t025",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen takes the funeral-style photo down. Behind it is a stack of flyers. Her picture appears on every page."
+    ],
+    [
+     "NARRATOR",
+     "It was a photograph Nate had taken before the three of them stopped sitting down for dinner together. Helen remembered him saying, \u201cHold that.\u201d She remembered the second afterward, when she had lowered the saucepan and laughed."
+    ],
+    [
+     "HELEN",
+     "You cut your brother out of the picture."
+    ],
+    [
+     "CLAIRE",
+     "He was in the reflection. It looked strange with two faces."
+    ],
+    [
+     "HELEN",
+     "That was his picture."
+    ],
+    [
+     "CLAIRE",
+     "I needed a nice one."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "nate",
+    "claire"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/05.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t026",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen slides a flyer flat on the table."
+    ],
+    [
+     "HELEN",
+     "Tell me what's happening here. One time. In order."
+    ],
+    [
+     "CLAIRE",
+     "I put up the listing on Wednesday. I kept saying estate sale because that gets more people than yard sale. The first lady asked how I'd been doing since I lost my mother. There were four people behind her. I said I'd been keeping busy."
+    ],
+    [
+     "HELEN",
+     "And when did you put the ribbon on?"
+    ],
+    [
+     "CLAIRE",
+     "Friday. People kept asking if the furniture was from a storage sale. They wanted to know whose things they were."
+    ],
+    [
+     "HELEN",
+     "They were mine on Wednesday."
+    ],
+    [
+     "CLAIRE",
+     "[very small] I know."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen slides a flyer flat on the table. Restrained, realistic emotion."
+  },
+  {
+   "id": "t027",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen sets the photograph face down. Claire instinctively reaches to turn it up. She stops."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen sets the photograph face down. Restrained, realistic emotion."
+  },
+  {
+   "id": "t028",
+   "lines": [
+    [
+     "NARRATOR",
+     "The doorbell. Jo arrives with folded moving blankets."
+    ],
+    [
+     "JO",
+     "I brought enough for the table and the chairs. Claire said the table was paid in full."
+    ],
+    [
+     "HELEN",
+     "I'm Helen. I live here."
+    ],
+    [
+     "JO",
+     "Oh. Jo. I manage the hall Claire's been renting."
+    ],
+    [
+     "CLAIRE",
+     "Jo. We said three thirty."
+    ],
+    [
+     "JO",
+     "It's three thirty."
+    ],
+    [
+     "NARRATOR",
+     "Claire checks her phone. Helen studies the folded blankets."
+    ],
+    [
+     "HELEN",
+     "What are you planning to do with my table?"
+    ],
+    [
+     "JO",
+     "She offered it in place of part of what she owes. We thought we'd use it in the front office. She said it was already packed."
+    ],
+    [
+     "HELEN",
+     "We ate at it the night before my trip. Does the hall need it today?"
+    ],
+    [
+     "JO",
+     "[one look at Claire] The hall needs the money. The table was her suggestion."
+    ]
+   ],
+   "chars": [
+    "jo",
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The doorbell. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t029",
+   "lines": [
+    [
+     "CLAIRE",
+     "The bookings are there. If you just give me through December, I can pay the balance."
+    ],
+    [
+     "JO",
+     "Two of the bookings called me this morning to see if the date was still theirs. You took deposits after I told you we couldn't confirm any more dates."
+    ],
+    [
+     "NARRATOR",
+     "Helen turns slowly toward Claire."
+    ],
+    [
+     "JO",
+     "I'm postponing the pickup until I know who can actually agree to it."
+    ],
+    [
+     "HELEN",
+     "I can tell you that now. Thank you for coming in person."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "jo",
+    "helen"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen turns slowly toward Claire. Restrained, realistic emotion."
+  },
+  {
+   "id": "t030",
+   "lines": [
+    [
+     "NARRATOR",
+     "Jo sets the blankets down anyway. She sees the crowd through the doorway."
+    ],
+    [
+     "JO",
+     "[soft] You might need these before I do."
+    ]
+   ],
+   "chars": [
+    "jo"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Jo sets the blankets down anyway. Restrained, realistic emotion."
+  },
+  {
+   "id": "t031",
+   "lines": [
+    [
+     "NARRATOR",
+     "On the stairs, a mover holds a roll of packing tape. Luis waits for Helen to finish coming down."
+    ],
+    [
+     "LUIS",
+     "I can call my dispatcher and say the job stopped. Somebody paid for two trucks and four people. I need to know who I put on the report."
+    ],
+    [
+     "CLAIRE",
+     "Put me on it."
+    ],
+    [
+     "LUIS",
+     "You did the booking, yeah. But who's paying for the wait?"
+    ],
+    [
+     "CLAIRE",
+     "I said put me on it."
+    ],
+    [
+     "NARRATOR",
+     "He writes it down. Claire makes a small move to look over his shoulder and thinks better of it."
+    ],
+    [
+     "HELEN",
+     "If anything is loaded now, could you tell me what it is?"
+    ],
+    [
+     "LUIS",
+     "One armchair and a sewing machine. Both still in the driveway. The armchair's going to a different buyer."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "luis",
+    "claire"
+   ],
+   "place": "",
+   "image": "Close-up in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: On the stairs, a mover holds a roll of packing tape. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t032",
+   "lines": [
+    [
+     "HELEN",
+     "Leave it on the truck where it is. I can sort out who gets it while you're here. The sewing machine I want back."
+    ],
+    [
+     "LUIS",
+     "All right. I'll get somebody."
+    ],
+    [
+     "NARRATOR",
+     "Claire watches him leave."
+    ],
+    [
+     "CLAIRE",
+     "[angry at how close she is to crying] How come he just said all right to you?"
+    ],
+    [
+     "HELEN",
+     "I asked him for something I could actually ask him for."
+    ],
+    [
+     "NARRATOR",
+     "She goes toward the door. Claire speaks before she can turn the handle."
+    ],
+    [
+     "CLAIRE",
+     "I got the money for the hall together yesterday. I sent the first payment this morning."
+    ],
+    [
+     "HELEN",
+     "With today's sales?"
+    ],
+    [
+     "CLAIRE",
+     "Some people paid in advance."
+    ],
+    [
+     "HELEN",
+     "How much of their money do you have left?"
+    ]
+   ],
+   "chars": [
+    "helen",
+    "luis",
+    "claire"
+   ],
+   "place": "",
+   "image": "Wide shot in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: Claire watches him leave. Restrained, realistic emotion."
+  },
+  {
+   "id": "t033",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire says nothing. The truck's backup beeper starts again, then stops."
+    ]
+   ],
+   "chars": [
+    "claire"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: Claire says nothing. Restrained, realistic emotion."
+  },
+  {
+   "id": "t034",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen borrows a pencil from a volunteer at the front table. She flips a flyer over and writes SALE PAUSED. Dot holds it flat while she writes."
+    ],
+    [
+     "DOT",
+     "What do I tell people who are halfway here?"
+    ],
+    [
+     "HELEN",
+     "Tell them I got home."
+    ],
+    [
+     "DOT",
+     "I don't want them to think you knew."
+    ],
+    [
+     "HELEN",
+     "You can tell them that, too."
+    ],
+    [
+     "NARRATOR",
+     "Mara returns with the young couple's receipt. Claire reaches for it first. Helen slides a baking tray across the table to hold papers."
+    ],
+    [
+     "MARA",
+     "They want to know whether to wait."
+    ],
+    [
+     "HELEN",
+     "I can make them coffee if they do. My daughter knows what they paid. I think it'll be faster if we do the receipts in order."
+    ],
+    [
+     "CLAIRE",
+     "[to Helen] You can't have them all stand there while I go through this."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "dot",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen borrows a pencil from a volunteer at the front table. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t035",
+   "lines": [
+    [
+     "HELEN",
+     "Where would you like them to go?"
+    ],
+    [
+     "CLAIRE",
+     "Home. I'll call them."
+    ],
+    [
+     "MARA",
+     "You didn't give the couple your number."
+    ],
+    [
+     "NARRATOR",
+     "Claire's phone starts vibrating. She has it on the table face up. Helen sees NATE."
+    ],
+    [
+     "HELEN",
+     "You can answer that."
+    ],
+    [
+     "CLAIRE",
+     "I don't know what to say to him."
+    ],
+    [
+     "HELEN",
+     "You can start with who's here."
+    ],
+    [
+     "NARRATOR",
+     "The vibration stops. In the new silence, a car door closes outside."
+    ],
+    [
+     "DOT",
+     "[looking through the window] Helen. That's his truck."
+    ],
+    [
+     "NARRATOR",
+     "A voice comes from the other end of the kitchen. Dot is standing beside the half-empty counter."
+    ],
+    [
+     "DOT",
+     "I know where she got the boxes. They were in my garage. She said you were helping her put things in storage."
+    ],
+    [
+     "CLAIRE",
+     "That was what I meant to do with some of it."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "mara"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire's phone starts vibrating. Restrained, realistic emotion."
+  },
+  {
+   "id": "t036",
+   "lines": [
+    [
+     "DOT",
+     "You asked if I still had a picture from Howard's funeral. I thought you were making your mom something."
+    ],
+    [
+     "HELEN",
+     "The picture you took of us by the flowers?"
+    ],
+    [
+     "DOT",
+     "The one of the table. The little ribbons and the glass with his name. I sent her three so she could find the one she needed."
+    ],
+    [
+     "NARRATOR",
+     "Helen looks back at the black ribbon."
+    ],
+    [
+     "HELEN",
+     "You could've put a price on a dresser in a driveway, Claire. You built a whole room around this."
+    ],
+    [
+     "CLAIRE",
+     "When people thought someone died, they stopped trying to bargain. They'd say they wanted the family to get the right price."
+    ],
+    [
+     "DOT",
+     "[stung now] I spent half a day telling people you were trying to do right by your mother."
+    ],
+    [
+     "CLAIRE",
+     "I didn't ask you to do that."
+    ]
+   ],
+   "chars": [
+    "dot",
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks back at the black ribbon. Restrained, realistic emotion."
+  },
+  {
+   "id": "t037",
+   "lines": [
+    [
+     "DOT",
+     "You didn't have to. You sat there with your head down and let me do it."
+    ],
+    [
+     "NARRATOR",
+     "Dot takes her apron off. She folds it and sets it down. Then she stays beside Helen."
+    ]
+   ],
+   "chars": [
+    "dot",
+    "helen"
+   ],
+   "place": "",
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Dot takes her apron off. Restrained, realistic emotion."
+  },
+  {
+   "id": "t038",
+   "lines": [
+    [
+     "NARRATOR",
+     "Nate stands outside. He has a folded blanket for the door. Rain comes off the gutter in a steady narrow sheet."
+    ],
+    [
+     "NATE",
+     "[to the floor, as if somebody is behind him] I paid for the door. The guys in the driveway said everything's on hold."
+    ],
+    [
+     "NARRATOR",
+     "Helen steps into the open doorway. Nate looks up. The folded blanket falls against his boots."
+    ],
+    [
+     "HELEN",
+     "[soft] You need to take a step left. The gutter leaks there."
+    ],
+    [
+     "NARRATOR",
+     "He takes the step automatically. They stand looking at one another."
+    ],
+    [
+     "NATE",
+     "You look like her."
+    ],
+    [
+     "HELEN",
+     "How much like her?"
+    ]
+   ],
+   "chars": [
+    "nate",
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/06.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t039",
+   "lines": [
+    [
+     "NARRATOR",
+     "Nate is trying to speak. He puts one hand against the doorframe."
+    ],
+    [
+     "NATE",
+     "Claire told me Wednesday. She said it was quick."
+    ],
+    [
+     "HELEN",
+     "I called you on Wednesday. Your birthday was the day before. I got the same voice saying the number wasn't in service."
+    ],
+    [
+     "NATE",
+     "I changed my number six years ago. I gave Claire the new one."
+    ],
+    [
+     "NARRATOR",
+     "Claire steps into the hall behind Helen. Nate sees her."
+    ],
+    [
+     "NATE",
+     "[quiet, every word clear] You said they were asking me to come in and identify you. You said I'd missed my chance."
+    ]
+   ],
+   "chars": [
+    "nate",
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the front porch in steady rain, water sheeting off a leaking gutter, grey afternoon light. Moment: Nate is trying to speak. Restrained, realistic emotion."
+  },
+  {
+   "id": "t040",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen looks back. Claire grips the end of the banister."
+    ],
+    [
+     "CLAIRE",
+     "I said it was too late to see her."
+    ],
+    [
+     "NATE",
+     "That's how I know what you meant."
+    ],
+    [
+     "NARRATOR",
+     "Helen steps back from the doorway. She leaves it all the way open."
+    ],
+    [
+     "HELEN",
+     "You want to come inside?"
+    ],
+    [
+     "NARRATOR",
+     "Nate looks down at the blanket. Helen reaches for it. He picks it up himself and comes in."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "nate"
+   ],
+   "place": "",
+   "image": "Medium shot in the front porch in steady rain, water sheeting off a leaking gutter, grey afternoon light. Moment: Helen looks back. Restrained, realistic emotion."
+  },
+  {
+   "id": "t041",
+   "lines": [
+    [
+     "NARRATOR",
+     "Nate sets the blanket down beside the pantry door. He touches an old pencil notch with one finger."
+    ],
+    [
+     "HELEN",
+     "They told me you wanted the whole door."
+    ],
+    [
+     "NATE",
+     "I asked if I could come in and take a picture. She said she had somebody who wanted it for salvage. There was a hundred-dollar deposit if I wanted her to hold it."
+    ],
+    [
+     "HELEN",
+     "You paid your sister a hundred dollars for a photograph of a door?"
+    ],
+    [
+     "NATE",
+     "I paid her so she wouldn't take it down before I got here."
+    ]
+   ],
+   "chars": [
+    "nate",
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/07.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t042",
+   "lines": [
+    [
+     "NARRATOR",
+     "He studies the notch again. Helen is watching him, waiting to see whether he'll look at her."
+    ],
+    [
+     "HELEN",
+     "That one was eleven. You said I'd measured you with wet hair and it wasn't fair."
+    ],
+    [
+     "NATE",
+     "[one breath of a laugh] I was wearing shoes the next time."
+    ],
+    [
+     "HELEN",
+     "I could see the shoes."
+    ],
+    [
+     "NATE",
+     "You wrote it down anyway."
+    ],
+    [
+     "NARRATOR",
+     "Their laughter nearly meets. Then it falls away."
+    ],
+    [
+     "NATE",
+     "What did you actually tell Claire after the fight?"
+    ],
+    [
+     "HELEN",
+     "I told her I wanted you to drop off your father's keys before you left town. And that I couldn't talk to you that night."
+    ],
+    [
+     "NATE",
+     "She said you didn't ever want to see me here again."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "nate",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He studies the notch again. Restrained, realistic emotion."
+  },
+  {
+   "id": "t043",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen grips the edge of the counter. She loosens her hand deliberately."
+    ],
+    [
+     "HELEN",
+     "What did you tell her to tell me?"
+    ],
+    [
+     "NATE",
+     "If you change your mind, call me."
+    ],
+    [
+     "NARRATOR",
+     "Quiet. Helen looks toward the hall. Claire is standing where she can hear both of them."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "nate",
+    "claire"
+   ],
+   "place": "",
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen grips the edge of the counter. Restrained, realistic emotion."
+  },
+  {
+   "id": "t044",
+   "lines": [
+    [
+     "CLAIRE",
+     "[defensive, fighting for breath] It wasn't like that every time."
+    ],
+    [
+     "HELEN",
+     "Start with one time it was."
+    ],
+    [
+     "CLAIRE",
+     "At Christmas, maybe a year later. Nate asked if he could come by. I said I'd check. You already had that whole thing with Dot's family planned."
+    ],
+    [
+     "HELEN",
+     "I ate toast with Dot that Christmas."
+    ],
+    [
+     "NATE",
+     "I sat in a laundromat till six because you said you were checking."
+    ],
+    [
+     "NARRATOR",
+     "Claire opens her mouth. Nate shakes his head a little."
+    ],
+    [
+     "CLAIRE",
+     "Mom said thank you for taking care of everything. The first time. Back when Dad died. It was the first time she'd said I made something easier for her."
+    ],
+    [
+     "HELEN",
+     "I meant the calls to the funeral home."
+    ],
+    [
+     "CLAIRE",
+     "I know what you meant."
+    ],
+    [
+     "HELEN",
+     "Then why are you telling me that now?"
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen",
+    "nate"
+   ],
+   "place": "",
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire opens her mouth. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t045",
+   "lines": [
+    [
+     "CLAIRE",
+     "[finally looking at her] Because at some point I started waiting to tell you things until I knew how you'd answer."
+    ],
+    [
+     "NATE",
+     "Did you ever want me to come home?"
+    ],
+    [
+     "CLAIRE",
+     "Sometimes."
+    ],
+    [
+     "NATE",
+     "When?"
+    ],
+    [
+     "NARRATOR",
+     "Claire searches. Nate lets her search. Dot's voice filters in from the living room, asking somebody to move a folding chair."
+    ],
+    [
+     "CLAIRE",
+     "[unsteady] Last year when I had to take Mom to the dentist. I had a forty-person booking that night. I thought if you were still here you'd have done it."
+    ],
+    [
+     "HELEN",
+     "I could've taken a cab, Claire."
+    ],
+    [
+     "CLAIRE",
+     "I know. I just wanted you to ask him to do something for once."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "nate",
+    "dot"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire searches. Restrained, realistic emotion."
+  },
+  {
+   "id": "t046",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen nods slightly, taking in how long her daughter has kept this inventory."
+    ],
+    [
+     "NARRATOR",
+     "An old dent in the pantry door catches Nate's eye. He presses his thumb into it."
+    ],
+    [
+     "NATE",
+     "You remember what this was?"
+    ],
+    [
+     "HELEN",
+     "Your father was trying to bring the old refrigerator in by himself."
+    ],
+    [
+     "NATE",
+     "He was trying to get it out. I was on the other end."
+    ],
+    [
+     "HELEN",
+     "You told me you weren't even here when he did that."
+    ],
+    [
+     "NATE",
+     "He told me to tell you that. We took it past you on the porch, and he said the new fridge would cover the mark. He forgot the door swung out."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "nate"
+   ],
+   "place": "",
+   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen nods slightly, taking in how long her daughter has kept this inventory. Restrained, realistic emotion."
+  },
+  {
+   "id": "t047",
+   "lines": [
+    [
+     "NARRATOR",
+     "A small laugh, this time shared. Claire looks at them. For an instant she appears to want to say what she remembers. She doesn't."
+    ],
+    [
+     "HELEN",
+     "I made myself believe he went to work that day and came home to find the new fridge here. That's the story I told every time I looked at the dent."
+    ],
+    [
+     "NATE",
+     "Why'd you believe that?"
+    ],
+    [
+     "HELEN",
+     "Because you'd told me. I'd never had to check what you were telling me before."
+    ],
+    [
+     "NARRATOR",
+     "Nate hears the second thing she has said."
+    ],
+    [
+     "NATE",
+     "I could've called Dot. I could've come over."
+    ],
+    [
+     "HELEN",
+     "I know."
+    ],
+    [
+     "NATE",
+     "I kept making that drive in my head. I'd get as far as your driveway. I never got out of the truck."
+    ],
+    [
+     "HELEN",
+     "You got out today."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen",
+    "nate"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: A small laugh, this time shared. Restrained, realistic emotion."
+  },
+  {
+   "id": "t048",
+   "lines": [
+    [
+     "NARRATOR",
+     "Nate keeps his thumb in the dent. The door swings a few inches between them."
+    ]
+   ],
+   "chars": [
+    "nate"
+   ],
+   "place": "",
+   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate keeps his thumb in the dent. Restrained, realistic emotion."
+  },
+  {
+   "id": "t049",
+   "lines": [
+    [
+     "NARRATOR",
+     "The hall beeps as Claire unlocks her phone. Nate hears a notification tone he knows."
+    ],
+    [
+     "NATE",
+     "I got that sound on mine when you took the hundred."
+    ],
+    [
+     "CLAIRE",
+     "There's a list. I can show you what came in."
+    ],
+    [
+     "NARRATOR",
+     "She scrolls. Helen waits for her to stop."
+    ],
+    [
+     "HELEN",
+     "Who's Jo's first payment to?"
+    ],
+    [
+     "CLAIRE",
+     "The hall. It was holding the dates for my events."
+    ],
+    [
+     "NATE",
+     "Didn't you get deposits for the events?"
+    ],
+    [
+     "CLAIRE",
+     "I used the September deposits to pay the August staff. It was supposed to be one catch-up month. There were three in a row."
+    ],
+    [
+     "HELEN",
+     "So the woman who bought the chairs was paying for somebody's wedding."
+    ],
+    [
+     "CLAIRE",
+     "[sharply] She was paying for chairs."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "nate",
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/08.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t050",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire hears herself. Helen waits."
+    ],
+    [
+     "CLAIRE",
+     "[lower] Yes. The money was going there."
+    ],
+    [
+     "NATE",
+     "What did you need her to think about Mom?"
+    ],
+    [
+     "CLAIRE",
+     "I needed her to stop asking for the person who could say no."
+    ],
+    [
+     "NARRATOR",
+     "The kitchen clock ticks. The answer seems to surprise all three of them."
+    ],
+    [
+     "HELEN",
+     "I would've heard you out if you'd asked for help."
+    ],
+    [
+     "CLAIRE",
+     "You'd have wanted to see everything."
+    ],
+    [
+     "HELEN",
+     "Yes."
+    ],
+    [
+     "CLAIRE",
+     "I didn't want you to see it."
+    ],
+    [
+     "NARRATOR",
+     "Helen turns the phone toward Claire. She taps a line with her fingertip."
+    ],
+    [
+     "HELEN",
+     "That says your brother paid on Thursday. The sale didn't start until this morning."
+    ],
+    [
+     "NATE",
+     "She called me back before I even found the listing."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "nate"
+   ],
+   "place": "",
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire hears herself. Restrained, realistic emotion."
+  },
+  {
+   "id": "t051",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire puts both hands flat on the counter."
+    ]
+   ],
+   "chars": [
+    "claire"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire puts both hands flat on the counter. Restrained, realistic emotion."
+  },
+  {
+   "id": "t052",
+   "lines": [
+    [
+     "NATE",
+     "Tell me something while we're standing in front of her. Why did you call me Wednesday?"
+    ],
+    [
+     "CLAIRE",
+     "I needed you to pick up. You haven't picked up for me since I borrowed the truck."
+    ],
+    [
+     "NATE",
+     "You could've texted about money. I'd have known what to do with that."
+    ],
+    [
+     "CLAIRE",
+     "I wanted you here. I was scared. Mom was coming back. I thought if you saw everything already moving, you'd help me finish it. You used to do that."
+    ],
+    [
+     "NATE",
+     "You thought I'd help you take the furniture."
+    ],
+    [
+     "CLAIRE",
+     "I thought you'd tell me what to do. Even if you were furious with me."
+    ],
+    [
+     "HELEN",
+     "You said I was dead because you wanted your brother in the room."
+    ]
+   ],
+   "chars": [
+    "nate",
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate speaks, tense and quiet. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t053",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire doesn't answer. The next sound is the front door opening. No one goes to check it."
+    ],
+    [
+     "NATE",
+     "[voice thin] I called a friend and asked him to sit with me on Wednesday. He brought beer. We sat on his porch. I went through every picture I had of her."
+    ],
+    [
+     "CLAIRE",
+     "Nate."
+    ],
+    [
+     "NATE",
+     "Let me finish. I don't need everybody to know that. I needed you to know it."
+    ],
+    [
+     "NARRATOR",
+     "Claire presses her mouth into a line. Helen stands close enough to touch Nate's sleeve and gives him time to move away. He stays."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "nate",
+    "helen"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire doesn't answer. Restrained, realistic emotion."
+  },
+  {
+   "id": "t054",
+   "lines": [
+    [
+     "NARRATOR",
+     "Nate reaches into his jacket, takes out his receipt, and lays it on the counter between them."
+    ],
+    [
+     "NATE",
+     "On the phone you said she'd left a list for who got what. Was I on it?"
+    ],
+    [
+     "CLAIRE",
+     "There wasn't a list."
+    ],
+    [
+     "NATE",
+     "Did you ever make one?"
+    ],
+    [
+     "CLAIRE",
+     "I wrote things down I thought people would ask for."
+    ],
+    [
+     "NATE",
+     "Was I on that one?"
+    ],
+    [
+     "NARRATOR",
+     "Claire looks to Helen. Helen is looking at Nate."
+    ],
+    [
+     "CLAIRE",
+     "I put your name by the door. Before I called you."
+    ],
+    [
+     "NATE",
+     "[slowly] You put my name by it because you knew I'd ask for it."
+    ],
+    [
+     "CLAIRE",
+     "I knew you would remember it."
+    ],
+    [
+     "NATE",
+     "You could've asked me to come take a picture of it with you."
+    ]
+   ],
+   "chars": [
+    "nate",
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate reaches into his jacket, takes out his receipt, and lays it on the counter between them. Restrained, realistic emotion."
+  },
+  {
+   "id": "t055",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire takes an uneven breath. Nate folds the receipt down its existing crease."
+    ],
+    [
+     "CLAIRE",
+     "There was a minute when I thought about calling back and saying I got it wrong."
+    ],
+    [
+     "HELEN",
+     "When?"
+    ],
+    [
+     "CLAIRE",
+     "When he stopped asking questions. I heard him get up and put his boots on. It sounded like Dad touching the floor when he got out of bed. I almost told him right then."
+    ],
+    [
+     "NATE",
+     "What stopped you?"
+    ],
+    [
+     "CLAIRE",
+     "[hardly any voice] He asked me if I'd eaten."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "nate",
+    "helen"
+   ],
+   "place": "",
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire takes an uneven breath. Restrained, realistic emotion."
+  },
+  {
+   "id": "t056",
+   "lines": [
+    [
+     "NARRATOR",
+     "She turns her back to them, one hand across her mouth. Nate looks at Helen. She holds his look. Neither moves to make it easier for Claire to finish."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "nate"
+   ],
+   "place": "",
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: She turns her back to them, one hand across her mouth. Restrained, realistic emotion."
+  },
+  {
+   "id": "t057",
+   "lines": [
+    [
+     "NARRATOR",
+     "Aaron appears at the sliding door with his daughter, Ella. The watch is slipped over her wrist, loose enough that she holds it in place with her thumb."
+    ],
+    [
+     "AARON",
+     "We can come back another time. There are a lot more people here than there were before."
+    ],
+    [
+     "HELEN",
+     "[warmer] Ella? I need about two minutes of your time."
+    ],
+    [
+     "ELLA",
+     "My dad says I have to give it back."
+    ],
+    [
+     "AARON",
+     "I said we should hear what she has to say."
+    ],
+    [
+     "NARRATOR",
+     "Helen sits at the end of her dining table. Ella takes the chair closest to the door."
+    ],
+    [
+     "HELEN",
+     "When my dad bought that, he had to get three links taken out. He kept them in a little paper envelope. One day I asked him why he kept them. He said he was optimistic about his wrists."
+    ]
+   ],
+   "chars": [
+    "aaron",
+    "ella",
+    "helen"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Aaron appears at the sliding door with his daughter, Ella. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t058",
+   "lines": [
+    [
+     "NARRATOR",
+     "The girl smirks. She turns the watch so the back faces up."
+    ],
+    [
+     "ELLA",
+     "There's an H scratched here."
+    ],
+    [
+     "HELEN",
+     "That's mine. He let me do it with a nail when I was about your age. I was supposed to see if I could put my name on something smaller than a shoe."
+    ],
+    [
+     "ELLA",
+     "Did he still wear it after?"
+    ],
+    [
+     "HELEN",
+     "Every day. Left wrist."
+    ],
+    [
+     "NARRATOR",
+     "Ella unclasps the watch and puts it on the table. Helen pulls a bill from her travel purse."
+    ],
+    [
+     "HELEN",
+     "How much did it cost you?"
+    ],
+    [
+     "ELLA",
+     "Eleven."
+    ]
+   ],
+   "chars": [
+    "ella",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: The girl smirks. Restrained, realistic emotion."
+  },
+  {
+   "id": "t059",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen adds a single. Claire watches from the doorway."
+    ],
+    [
+     "CLAIRE",
+     "I sold it for sixty."
+    ],
+    [
+     "AARON",
+     "[plain] I gave her eleven. I made up the rest."
+    ],
+    [
+     "HELEN",
+     "[to Claire] Then put sixty under Aaron's name on the list. I'll take these eleven out of what you pay him."
+    ],
+    [
+     "NARRATOR",
+     "Ella slides the watch toward Helen but holds on to the edge for a moment."
+    ],
+    [
+     "ELLA",
+     "You should put the other letters on it."
+    ],
+    [
+     "NARRATOR",
+     "Helen puts it on. It falls loose around her wrist, too."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "aaron"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Helen adds a single. Restrained, realistic emotion."
+  },
+  {
+   "id": "t060",
+   "lines": [
+    [
+     "NARRATOR",
+     "Aaron and Ella leave. Helen studies the watch. Claire watches her from the kitchen threshold."
+    ],
+    [
+     "CLAIRE",
+     "What did you do the first time Dad lost it?"
+    ],
+    [
+     "HELEN",
+     "I went back through the whole hardware store with him. We had them empty a lawn mower display because he thought it slipped through a shelf."
+    ],
+    [
+     "CLAIRE",
+     "Where was it?"
+    ],
+    [
+     "HELEN",
+     "On the dashboard. He'd taken it off because the truck was too hot."
+    ],
+    [
+     "NARRATOR",
+     "Claire smiles for half a second."
+    ],
+    [
+     "CLAIRE",
+     "Did you make him go in and tell them?"
+    ],
+    [
+     "HELEN",
+     "He said he'd go back next time he needed something. I told him I needed batteries."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "aaron"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Aaron and Ella leave. Restrained, realistic emotion."
+  },
+  {
+   "id": "t061",
+   "lines": [
+    [
+     "NARRATOR",
+     "The smile has gone. Claire looks down."
+    ],
+    [
+     "CLAIRE",
+     "You used to make me do that, too."
+    ],
+    [
+     "HELEN",
+     "I remember."
+    ],
+    [
+     "CLAIRE",
+     "It felt like you were trying to catch me at being a bad person."
+    ],
+    [
+     "NARRATOR",
+     "Helen takes a breath before she answers."
+    ],
+    [
+     "HELEN",
+     "I thought you were worth standing beside when you got it wrong."
+    ],
+    [
+     "NARRATOR",
+     "Claire looks at the front room. People have begun to drift back from their cars. She pushes her hair behind one ear. She keeps looking for a few beats."
+    ],
+    [
+     "CLAIRE",
+     "Will you stand beside me now?"
+    ],
+    [
+     "HELEN",
+     "I'll be in the room. You have to talk to them."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Close-up in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: The smile has gone. Restrained, realistic emotion."
+  },
+  {
+   "id": "t062",
+   "lines": [
+    [
+     "NARRATOR",
+     "Luis comes in with the sewing machine. Nate moves quickly to clear half the table. Luis sets it down, then rubs one hand across the top of the case to brush off a little rain."
+    ],
+    [
+     "LUIS",
+     "Your armchair buyer is out there. She says she's willing to come back tomorrow."
+    ],
+    [
+     "HELEN",
+     "Could you ask her to come in? She shouldn't have to stand next to a truck waiting for me."
+    ],
+    [
+     "NARRATOR",
+     "Nate picks up a crocheted blanket from one of the boxes. Helen catches him putting it over an empty seat."
+    ],
+    [
+     "HELEN",
+     "You don't have to go around fixing it."
+    ],
+    [
+     "NATE",
+     "I don't know where to put my hands."
+    ],
+    [
+     "HELEN",
+     "There was a stack of cups by the coffee. There might be two left."
+    ]
+   ],
+   "chars": [
+    "nate",
+    "luis",
+    "helen"
+   ],
+   "place": "",
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Luis comes in with the sewing machine. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t063",
+   "lines": [
+    [
+     "NARRATOR",
+     "He goes to find them. Claire stands behind the folding table, her attention fixed on the front walk."
+    ],
+    [
+     "CLAIRE",
+     "Jo's still here."
+    ],
+    [
+     "HELEN",
+     "I asked if she'd stay for a minute."
+    ],
+    [
+     "CLAIRE",
+     "[afraid now] Are you going to call the people with bookings?"
+    ],
+    [
+     "HELEN",
+     "I don't have their numbers. You do."
+    ],
+    [
+     "CLAIRE",
+     "What if all of them ask for their money right now?"
+    ],
+    [
+     "HELEN",
+     "What are they supposed to ask you for?"
+    ],
+    [
+     "NARRATOR",
+     "Claire runs a finger over the corner of the table. The armchair buyer knocks before entering, even though the door is open."
+    ],
+    [
+     "ARMCHAIR BUYER",
+     "I can leave my name. I'm sorry you're having this day."
+    ],
+    [
+     "HELEN",
+     "It used to be the chair I'd sit in when I got home from a trip. If the men can bring it back in, I'd like to sit in it again."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "jo",
+    "helen"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: He goes to find them. Restrained, realistic emotion."
+  },
+  {
+   "id": "t064",
+   "lines": [
+    [
+     "NARRATOR",
+     "The teal armchair is back in its place. Helen sits. The room starts to fill with people coming back for their orders, or for a reason to tell their neighbors what they saw."
+    ],
+    [
+     "CLAIRE",
+     "[addressing everyone, a brittle little smile] I can explain. My mother came home early. Some of the things we thought she'd be ready to let go of, she's decided to keep. If you leave your names, we'll call you after we've worked out the details as a family."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The teal armchair is back in its place. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t065",
+   "lines": [
+    [
+     "NARRATOR",
+     "Several buyers look at their slips. One man starts putting on his coat."
+    ],
+    [
+     "HELEN",
+     "[normal speaking voice] Stay a minute. There was a sign beside my photograph that said I'd died. Has somebody still got it?"
+    ],
+    [
+     "NARRATOR",
+     "Dot raises her hand halfway. She has folded the sign in thirds, like a letter."
+    ],
+    [
+     "HELEN",
+     "Thank you. You can put it down. I was away for ten days. My daughter knew where I was. I didn't ask her to sell the furniture."
+    ],
+    [
+     "CLAIRE",
+     "[through her teeth] Mom, please."
+    ],
+    [
+     "HELEN",
+     "You asked these people to give you money. You can tell them what happened."
+    ],
+    [
+     "CLAIRE",
+     "What do you want me to say to them?"
+    ],
+    [
+     "HELEN",
+     "Tell them what you can do for them today. One person at a time."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "dot",
+    "claire"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Several buyers look at their slips. Restrained, realistic emotion."
+  },
+  {
+   "id": "t066",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire glances at the hall. Nate is there, holding two mismatched cups. He sets one next to Helen. He doesn't bring the second to Claire."
+    ],
+    [
+     "CLAIRE",
+     "[trying to be useful] I can take down the listing right now."
+    ],
+    [
+     "HELEN",
+     "Before you do, put my name at the top and tell them I came home."
+    ],
+    [
+     "CLAIRE",
+     "You want me to put that on the sale page?"
+    ],
+    [
+     "HELEN",
+     "Where did you tell them I was gone?"
+    ],
+    [
+     "NARRATOR",
+     "Claire opens the listing. Her thumbs hover over the screen."
+    ],
+    [
+     "CLAIRE",
+     "[reading as she types] \u201cThe sale is canceled. Helen Mercer is alive and did not authorize the sale. I posted this.\u201d"
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "nate"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire glances at the hall. Restrained, realistic emotion."
+  },
+  {
+   "id": "t067",
+   "lines": [
+    [
+     "NARRATOR",
+     "She stops. Helen doesn't look away."
+    ],
+    [
+     "CLAIRE",
+     "[reading the last words herself] \u201cMy name is Claire Mercer. Please contact me about a refund.\u201d"
+    ],
+    [
+     "NARRATOR",
+     "She posts it. Mara's phone sounds from the folding chair. A second phone follows."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "mara"
+   ],
+   "place": "",
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: She stops. Restrained, realistic emotion."
+  },
+  {
+   "id": "t068",
+   "lines": [
+    [
+     "NARRATOR",
+     "Jo pulls a chair away from the wall. She addresses Claire directly so the buyers have no reason to think it concerns them."
+    ],
+    [
+     "JO",
+     "Two people have paid deposits for dates I didn't confirm. You and I can call them from the hall tomorrow. If you want me there while you do it, I can be there."
+    ],
+    [
+     "CLAIRE",
+     "[embarrassed] You're going to let me come back in?"
+    ],
+    [
+     "JO",
+     "You need somewhere to do the calls. My office has a door that shuts."
+    ],
+    [
+     "HELEN",
+     "You two can work out who uses her office. These people are here now."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "jo",
+    "helen"
+   ],
+   "place": "",
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Jo pulls a chair away from the wall. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t069",
+   "lines": [
+    [
+     "NARRATOR",
+     "She gestures toward Mara, who has an old receipt book and a pen."
+    ],
+    [
+     "MARA",
+     "I can write the amount down while you look up the payment. Can you do it in cash, on the phone, or later?"
+    ],
+    [
+     "CLAIRE",
+     "Three on the phone now. The rest depends on what I took in cash. Let me count it."
+    ],
+    [
+     "NARRATOR",
+     "A man near the back holds up a receipt."
+    ],
+    [
+     "MAN",
+     "Mine was twenty-five. I got a box of glasses already in my car. I'm happy to keep the glasses if she's happy to let me have them."
+    ]
+   ],
+   "chars": [
+    "mara",
+    "claire"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: She gestures toward Mara, who has an old receipt book and a pen. Restrained, realistic emotion."
+  },
+  {
+   "id": "t070",
+   "lines": [
+    [
+     "NARRATOR",
+     "Everyone looks at Helen. She considers it."
+    ],
+    [
+     "HELEN",
+     "Which glasses?"
+    ],
+    [
+     "MAN",
+     "Six green ones. One has a chip."
+    ],
+    [
+     "HELEN",
+     "Wrap the chipped one on its own. It catches on the other rims."
+    ],
+    [
+     "NARRATOR",
+     "The man smiles for a second. He pulls his receipt back toward him."
+    ],
+    [
+     "NARRATOR",
+     "The sale ended with a few things going out the door anyway. Helen heard herself say yes twice. Each time she knew exactly who she'd said it to."
+    ],
+    [
+     "NARRATOR",
+     "A woman near the window raises a bright yellow sticker, the way she might take a number at a deli."
+    ],
+    [
+     "WOMAN",
+     "Does anybody know whether this was paid for? I got it from a gentleman in the driveway."
+    ],
+    [
+     "CLAIRE",
+     "Which item?"
+    ],
+    [
+     "WOMAN",
+     "The bed."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Everyone looks at Helen. Restrained, realistic emotion."
+  },
+  {
+   "id": "t071",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen looks up. Claire sees the expression before anybody else does."
+    ],
+    [
+     "CLAIRE",
+     "I sold it online. What did the gentleman say?"
+    ],
+    [
+     "WOMAN",
+     "He's my brother. He paid. I'm the one who needs it. He said you'd have it wrapped by now."
+    ],
+    [
+     "NARRATOR",
+     "Claire looks through her list. She finds the line and moves her finger down it."
+    ],
+    [
+     "CLAIRE",
+     "I can reverse your brother's payment. I'll do it while you're here."
+    ],
+    [
+     "WOMAN",
+     "What am I supposed to do for tonight? The bed I had is on my brother's truck. We were taking it to the dump on the way home."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks up. Restrained, realistic emotion."
+  },
+  {
+   "id": "t072",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen looks at Luis through the open doorway."
+    ],
+    [
+     "HELEN",
+     "Is there still room on your truck for one thing if the customer agrees?"
+    ],
+    [
+     "LUIS",
+     "Depends what it is."
+    ],
+    [
+     "HELEN",
+     "Her bed. She already has it. It needs a ride back inside."
+    ],
+    [
+     "NARRATOR",
+     "The woman looks at her yellow sticker, then back at Helen."
+    ],
+    [
+     "WOMAN",
+     "I don't know if my brother will think that's funny."
+    ],
+    [
+     "HELEN",
+     "Mine was almost out the door when I got here. I'd take the free ride."
+    ],
+    [
+     "NARRATOR",
+     "The woman holds out her phone to call her brother."
+    ],
+    [
+     "CLAIRE",
+     "[quickly, before anybody else offers] I'll pay for the stop. Luis, put it on my bill. Tell me how much first so I can write it down."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "luis",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks at Luis through the open doorway. Restrained, realistic emotion."
+  },
+  {
+   "id": "t073",
+   "lines": [
+    [
+     "NARRATOR",
+     "Luis nods. It is the first time Claire has asked what something will cost before she promises it."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "luis"
+   ],
+   "place": "",
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Luis nods. Restrained, realistic emotion."
+  },
+  {
+   "id": "t074",
+   "lines": [
+    [
+     "NARRATOR",
+     "The last truck pulls away. There are still four people inside, waiting on the sofa. Claire sets aside a little pad with the names of the people she has been unable to pay."
+    ],
+    [
+     "CLAIRE",
+     "[flat, exhausted] Can you cover three refunds? I can pay you when the hall sorts things out."
+    ],
+    [
+     "HELEN",
+     "If somebody needs bus fare home or they need their groceries tonight, tell me. I'm not putting money in the tin so you can tell everybody you handled it."
+    ],
+    [
+     "CLAIRE",
+     "I didn't say I handled it."
+    ],
+    [
+     "HELEN",
+     "You said we'd call them as a family. I know what that sentence costs. I paid it when you said we'd take care of your father. I paid it when you said we'd call your brother. Don't use \u201cwe\u201d for this."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/09.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t075",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire looks up. She has mascara under one eye and makes no attempt to wipe it."
+    ],
+    [
+     "CLAIRE",
+     "I kept thinking one day I'd make enough that I could give you something you really wanted. In my head it was this big trip. You paid for your own trip before I could do it."
+    ],
+    [
+     "HELEN",
+     "I wanted you to bring a bag of ice to my birthday."
+    ],
+    [
+     "CLAIRE",
+     "That's all?"
+    ],
+    [
+     "HELEN",
+     "There were eight people waiting for cold drinks. It would've helped."
+    ],
+    [
+     "NARRATOR",
+     "Claire lets out one short surprised laugh. It vanishes. Mara pulls a chair out from the wall so Claire can sit."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen",
+    "mara"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire looks up. Restrained, realistic emotion."
+  },
+  {
+   "id": "t076",
+   "lines": [
+    [
+     "CLAIRE",
+     "[to the four waiting buyers, nervous] I can call each of you tomorrow with an update, if that's okay. Could we do the rest privately? People have been here a long time."
+    ],
+    [
+     "NARRATOR",
+     "A woman with a folded receipt gets up. Helen puts one hand on the arm of the chair."
+    ],
+    [
+     "HELEN",
+     "[very calm] You took their money in this room. You can give it back in this room."
+    ],
+    [
+     "NARRATOR",
+     "Every clock in the room ticks slightly out of time with the others."
+    ],
+    [
+     "CLAIRE",
+     "[to the woman, direct at last] I can pay yours now. I can't pay everybody today. If you want to see what I write down, stay here while I write it."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: A woman with a folded receipt gets up. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t077",
+   "lines": [
+    [
+     "NARRATOR",
+     "The woman sits beside her. Claire reads out the amount before she brings up the payment. She waits for the woman to see it on her own phone."
+    ],
+    [
+     "WOMAN",
+     "It's there."
+    ],
+    [
+     "NARRATOR",
+     "Claire hands her the little paper receipt. She takes the next one. Dot reaches for the photograph on the table. This time she asks before touching it."
+    ],
+    [
+     "DOT",
+     "[to Helen, gently] Where do you want it?"
+    ],
+    [
+     "HELEN",
+     "Bookshelf. The bottom shelf. I can find a better place for it tomorrow."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "dot",
+    "helen"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The woman sits beside her. Restrained, realistic emotion."
+  },
+  {
+   "id": "t078",
+   "lines": [
+    [
+     "NARRATOR",
+     "Dot removes the ribbon and sets the frame down. Helen sees the empty spot where the sale table had been and rests her feet there."
+    ],
+    [
+     "NARRATOR",
+     "The man who bought the green glasses returns. He sets one glass down. His coat is wet again."
+    ],
+    [
+     "MAN",
+     "This fell out of the newspaper. I thought you'd want it before I left."
+    ],
+    [
+     "NARRATOR",
+     "He slides a snapshot across the table. Helen picks it up by one corner. A very young Nate and Claire are sitting crookedly on the armchair, in the same Christmas pajamas."
+    ],
+    [
+     "CLAIRE",
+     "[under her breath] We used to fight over that chair."
+    ],
+    [
+     "HELEN",
+     "You both wanted the arm with the window."
+    ],
+    [
+     "MAN",
+     "I was going to chuck out the newspaper when I got home. I'm glad I took a look."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "dot",
+    "claire"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Dot removes the ribbon and sets the frame down. Restrained, realistic emotion."
+  },
+  {
+   "id": "t079",
+   "lines": [
+    [
+     "NARRATOR",
+     "He takes the glass back and goes. Claire turns the picture toward herself."
+    ],
+    [
+     "CLAIRE",
+     "Do you want me to put this away?"
+    ],
+    [
+     "HELEN",
+     "Leave it here. I want to look at it when I've got time."
+    ],
+    [
+     "NARRATOR",
+     "Claire moves the photo away from the cash box. Her phone buzzes with a buyer's response to a refund. She picks it up herself."
+    ],
+    [
+     "CLAIRE",
+     "[on the phone, with some of her old brightness gone] Yes. It's Claire. I can tell you what I paid back today. The rest is still my responsibility. Do you have something to write that down on?"
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen"
+   ],
+   "place": "",
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: He takes the glass back and goes. Restrained, realistic emotion."
+  },
+  {
+   "id": "t080",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen listens until Claire says her own name a second time, spelling it out. Then she goes to the kitchen."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen listens until Claire says her own name a second time, spelling it out. Restrained, realistic emotion."
+  },
+  {
+   "id": "t081",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen joins Nate in the kitchen while Claire works through the last receipt. Nate has found the two cups. One has a cartoon duck on it."
+    ],
+    [
+     "NATE",
+     "I didn't know if you still drank tea."
+    ],
+    [
+     "HELEN",
+     "This is hot water."
+    ],
+    [
+     "NATE",
+     "There isn't a kettle."
+    ],
+    [
+     "HELEN",
+     "I can work with that."
+    ],
+    [
+     "NARRATOR",
+     "They sip. Their cups sound different when they touch the table."
+    ],
+    [
+     "NATE",
+     "About Dad's keys. I put them in the mail slot that night. I should've waited for you to get home."
+    ],
+    [
+     "HELEN",
+     "I found them in the morning. Had to leave for work and I was still mad. I put them in my purse. They made that little clicking sound all day."
+    ],
+    [
+     "NATE",
+     "[troubled] I'm sorry."
+    ],
+    [
+     "HELEN",
+     "I know. I don't remember the last thing I said before you left. I remember how I said it."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "nate"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen joins Nate in the kitchen while Claire works through the last receipt. Restrained, realistic emotion.",
+   "cut": true
+  },
+  {
+   "id": "t082",
+   "lines": [
+    [
+     "NATE",
+     "You can have my number. If you want it."
+    ],
+    [
+     "HELEN",
+     "Put it in while I'm watching."
+    ],
+    [
+     "NARRATOR",
+     "He takes her phone and types. He calls himself once. His own phone rings in his pocket. He lets it ring again."
+    ],
+    [
+     "HELEN",
+     "Now I know that's you."
+    ],
+    [
+     "NARRATOR",
+     "Nate rinses the cups. Helen gets a dish towel from the drawer. The drawer catches on the knob under it. Nate lifts at just the right point."
+    ],
+    [
+     "HELEN",
+     "You remember the drawer."
+    ],
+    [
+     "NATE",
+     "I didn't remember until it stuck."
+    ]
+   ],
+   "chars": [
+    "nate",
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He takes her phone and types. Restrained, realistic emotion."
+  },
+  {
+   "id": "t083",
+   "lines": [
+    [
+     "NARRATOR",
+     "He hands her a cup. She dries it slowly, looking at the duck on it."
+    ],
+    [
+     "HELEN",
+     "After you left, I took this out of the cupboard once. I was going to give it to Dot when she brought boxes over for the church. I told her to take anything I put on the table."
+    ],
+    [
+     "NATE",
+     "What happened?"
+    ],
+    [
+     "HELEN",
+     "I put it behind the cookie jar."
+    ],
+    [
+     "NATE",
+     "Did you tell her why?"
+    ],
+    [
+     "HELEN",
+     "I didn't give her much reason to ask. I put eight other cups on the table."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "dot",
+    "nate"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He hands her a cup. Restrained, realistic emotion."
+  },
+  {
+   "id": "t084",
+   "lines": [
+    [
+     "NARRATOR",
+     "From the other room, Claire asks Mara to check a number. Nate hears her say \u201cplease\u201d before asking a second time."
+    ],
+    [
+     "NATE",
+     "Do you want me to see if she needs something?"
+    ],
+    [
+     "HELEN",
+     "You can if you want. You don't have to go because I looked up."
+    ],
+    [
+     "NARRATOR",
+     "He stays where he is. Helen turns the cup upside down on the counter."
+    ],
+    [
+     "NATE",
+     "Would you come out next Saturday? See where I've been living."
+    ],
+    [
+     "HELEN",
+     "Is there a gutter?"
+    ],
+    [
+     "NATE",
+     "There are three. They're all terrible."
+    ],
+    [
+     "HELEN",
+     "All right. I'll wear my boots."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "nate",
+    "mara"
+   ],
+   "place": "",
+   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: From the other room, Claire asks Mara to check a number. Restrained, realistic emotion."
+  },
+  {
+   "id": "t085",
+   "lines": [
+    [
+     "NARRATOR",
+     "He smiles. He looks down at the old floor and leans his hip against the counter, the way he did when he lived there."
+    ]
+   ],
+   "chars": [
+    "helen"
+   ],
+   "place": "",
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He smiles. Restrained, realistic emotion."
+  },
+  {
+   "id": "t086",
+   "lines": [
+    [
+     "NARRATOR",
+     "The last buyer leaves. Dusk through the kitchen window. Nate picks the blanket up from the floor and shakes it out. He folds it once, then again."
+    ],
+    [
+     "NATE",
+     "What do you want to do with the door?"
+    ],
+    [
+     "HELEN",
+     "Open it. I think there's tea behind it."
+    ],
+    [
+     "NARRATOR",
+     "He pulls the pantry door open. It squeaks in two familiar notes. Helen finds a box of tea and, under it, an old pencil worn down almost to nothing."
+    ],
+    [
+     "HELEN",
+     "Turn around a second."
+    ],
+    [
+     "NATE",
+     "For what?"
+    ]
+   ],
+   "chars": [
+    "nate",
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/10.jpg",
+   "image": "",
+   "cut": true
+  },
+  {
+   "id": "t087",
+   "lines": [
+    [
+     "NARRATOR",
+     "She holds up the pencil. Nate looks at it a moment. He sets the blanket aside and fits his back against the door. His boots are still on."
+    ],
+    [
+     "HELEN",
+     "Shoes this time, too?"
+    ],
+    [
+     "NATE",
+     "You're the one with the pencil."
+    ],
+    [
+     "NARRATOR",
+     "She reaches a little higher than she expected. A tiny scrape. He turns to look at the mark."
+    ],
+    [
+     "NATE",
+     "What are you going to write next to it?"
+    ],
+    [
+     "HELEN",
+     "Sunday."
+    ],
+    [
+     "NARRATOR",
+     "She writes the word. Claire can be heard in the living room, counting money with Mara. Nobody goes to ask how much is left."
+    ],
+    [
+     "NATE",
+     "[softly] Have you got a spare pillow?"
+    ],
+    [
+     "HELEN",
+     "Probably. Check the bed. They hadn't got that far."
+    ]
+   ],
+   "chars": [
+    "nate",
+    "helen",
+    "claire"
+   ],
+   "place": "",
+   "image": "Over-the-shoulder shot in Helen's cream kitchen at dusk, warm window light, the oak pantry door. Moment: She holds up the pencil. Restrained, realistic emotion."
+  },
+  {
+   "id": "t088",
+   "lines": [
+    [
+     "NARRATOR",
+     "He looks back at her. She is already reaching for his cup."
+    ],
+    [
+     "NARRATOR",
+     "The door stayed where it had always been. Before Helen turned out the kitchen light, there were two cups upside down on the rack. She left his on the side he used to reach for."
+    ]
+   ],
+   "chars": [
+    "helen"
+   ],
+   "place": "",
+   "image": "Medium shot in Helen's cream kitchen at dusk, warm window light, the oak pantry door. Moment: He looks back at her. Restrained, realistic emotion."
+  }
+ ],
+ "thumbnail_file": "karma/sold/thumb.jpg",
+ "youtube": {
+  "title": "She Came Home From Vacation to Find Her Own Funeral Sale",
+  "category": "24",
+  "description": "Helen Mercer came home from a ten-day trip and walked into an estate sale. Strangers were buying her bed, her kettle, her father's watch. Next to the coffee sat her own photograph, wrapped in a black ribbon.\n\nHer daughter had told everyone she was dead. Her son had believed it.\n\nKarma Tales: stories where the truth always finds its way home.\n\nThis story is fiction. Any resemblance to real people or events is coincidental. Narration and images are AI-generated.\n\n#karmatales #familydrama #audiodrama #familysecrets",
+  "tags": [
+   "karma tales",
+   "family drama",
+   "audio drama",
+   "estate sale",
+   "mother and daughter",
+   "family secrets",
+   "betrayal story",
+   "story for adults",
+   "drama story",
+   "karma story"
+  ],
+  "shorts_description": "Full story on Karma Tales: She Came Home From Vacation to Find Her Own Funeral Sale\n\n#shorts #karmatales #familydrama"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "from": "t001",
+   "to": "t010",
+   "title": "SHE CAME HOME|TO HER OWN FUNERAL",
+   "youtube_title": "She Came Home Early and Found Her Own Funeral Sale #shorts"
+  },
+  {
+   "id": "short2",
+   "from": "t014",
+   "to": "t015",
+   "title": "WHO IS WEARING|MY FATHER'S WATCH?",
+   "youtube_title": "Her Daughter Sold Her Father's Watch. She Was Still Alive. #shorts"
+  },
+  {
+   "id": "short3",
+   "from": "t038",
+   "to": "t039",
+   "title": "HER SON THOUGHT|SHE WAS DEAD",
+   "youtube_title": "Her Son Grieved Her for 4 Days. Then She Opened the Door. #shorts"
+  },
+  {
+   "id": "short4",
+   "from": "t057",
+   "to": "t058",
+   "title": "THE LITTLE GIRL|AND THE WATCH",
+   "youtube_title": "A Little Girl Bought Her Dead Father's Watch for $11 #shorts"
+  },
+  {
+   "id": "short5",
+   "from": "t064",
+   "to": "t065",
+   "title": "\"HELEN MERCER|IS ALIVE\"",
+   "youtube_title": "She Made Her Daughter Post the Truth in Front of Everyone #shorts"
+  }
+ ]
+}

@@ -210,6 +210,10 @@ def picture(spec, scene, refs):
     if target.exists() and scene["id"] not in REDO:
         print(f"Image {scene['id']} reused")
         return
+    if scene.get("file"):  # a frame supplied with the script
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(ROOT / scene["file"]), "-q:v", "2", str(target)], check=True)
+        print(f"Image {scene['id']} from {scene['file']}")
+        return
     who = scene.get("chars", [])
     place = spec.get("places", {}).get(scene.get("place", ""), "")
     prompt = spec["style"] + place + " " + " ".join(spec["looks"][c] + "." for c in who) + " " + scene["image"]
@@ -252,7 +256,7 @@ def clips(spec, lengths):
     for s in spec["scenes"]:
         if not s.get("motion") or s["id"] not in lengths:
             continue
-        seconds = 10 if lengths[s["id"]] > 7 else 5
+        seconds = s.get("motion_seconds") or (10 if lengths[s["id"]] > 7 else 5)
         if (ASSETS / f"{s['id']}.mp4").exists() and s["id"] not in REDO:
             jobs.append((s, seconds, True))
         else:
@@ -351,7 +355,7 @@ def main():
 
     # Images first: they are kept and reused by a later run if anything after this fails,
     # while a voiced performance cannot be reused.
-    todo = [s for s in spec["scenes"] if s["id"] in REDO or not (ASSETS / f"{s['id']}.jpg").exists()]
+    todo = [s for s in spec["scenes"] if not s.get("file") and (s["id"] in REDO or not (ASSETS / f"{s['id']}.jpg").exists())]
     needed = {c.split(":")[0] for s in todo for c in s.get("chars", [])}
     for name in needed:
         path = ROOT / spec["cast"][name]
