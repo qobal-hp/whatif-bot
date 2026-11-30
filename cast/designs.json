@@ -1,0 +1,56 @@
+{
+ "claire": {
+  "description": "An American woman of 37, a charming event planner under pressure. Bright, quick, rapid talker who fills every silence, polished smile in her voice that cracks when she is scared. Natural, realistic, not theatrical.",
+  "model": "eleven_ttv_v3",
+  "previews": [
+   "Ykgm8aDAYNxhgLWqw9CF",
+   "kOPjjuC3Xy5N0EePCjJl",
+   "U0vj42upUgBcsZCZgmaA"
+  ]
+ },
+ "nate": {
+  "description": "An American man of 41, guarded and plainspoken, a working man from the Midwest. Low, quiet, slightly rough voice, few words, deep feeling held back. Natural and realistic.",
+  "model": "eleven_ttv_v3",
+  "previews": [
+   "AZFFYWEOoDq7x5wq79Rh",
+   "nNcsOcm4nDubnJUnzML3",
+   "JuK0kE5ATEZm4heJMpJo"
+  ]
+ },
+ "mara": {
+  "description": "An American woman of 55, a blunt, curious estate-sale buyer who wears hearing aids. Slightly loud, matter-of-fact, dry humor, warm underneath. Natural and realistic.",
+  "model": "eleven_ttv_v3",
+  "previews": [
+   "92yW2OpzWBlCm8d9aSfw",
+   "ty1ARaLPrx75KlfP58Xb",
+   "0Xm2oYFc9i8NvI0eDvk3"
+  ]
+ },
+ "dot": {
+  "description": "An American woman of 65, a warm, kindly neighbor from a small town. Soft, slightly shaky older voice, gentle and embarrassed, motherly. Natural and realistic.",
+  "model": "eleven_ttv_v3",
+  "previews": [
+   "YRe0Aj9DCUCsa5vRTYQx",
+   "NfvL5Mw5oyRVkbi1OLHT",
+   "vGiEBp6BL6c5zmTOp8tA"
+  ]
+ },
+ "luis": {
+  "description": "An American man of 46 with a light Mexican-American accent, a moving crew lead. Polite, practical, calm and friendly, mid-low voice. Natural and realistic.",
+  "model": "eleven_ttv_v3",
+  "previews": [
+   "UtRg1rSJ64JBJvnTuDnc",
+   "Mgb8GyS6QGYzXQ1Bzcyc",
+   "5JyEpXfOeYCySVPT1GVL"
+  ]
+ },
+ "jo": {
+  "description": "An American woman of 54, a firm, untheatrical venue manager. Even, low, businesslike voice, no-nonsense but fair, quietly kind. Natural and realistic.",
+  "model": "eleven_ttv_v3",
+  "previews": [
+   "v9QnFBYdaF67WDtJWenC",
+   "hpfgHvahF5tbaBW0XkLu",
+   "atm2o4w3pofeROMIS9oD"
+  ]
+ }
+}
