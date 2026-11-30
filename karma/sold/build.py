@@ -142,15 +142,15 @@ def main():
                 s["cut"] = True
             scenes.append(s)
     # The hook: the first two moments move (5-second clips), everything after is still pictures.
-    scenes[0]["file"], scenes[0]["image"] = "karma/sold/frames/01.jpg", ""
-    scenes[0]["motion"] = "Slow push in from the doorway as Helen stops with her suitcase, the buyer in the blue cardigan turns with the sweater, the memorial photo with black ribbon in the background"
+    scenes[0]["file"], scenes[0]["image"] = "karma/sold/frames/05.jpg", ""
+    scenes[0]["motion"] = "Slow push in on Helen's face as she stares at her own framed memorial portrait with a black ribbon, her hand tightening on the frame"
     scenes[0]["motion_seconds"] = 5
-    scenes[1]["file"], scenes[1]["image"] = "karma/sold/frames/05.jpg", ""
-    scenes[1]["motion"] = "Slow push in on Helen's face as she stares at her own framed memorial portrait with a black ribbon, her hand tightening on the frame"
+    scenes[1]["file"], scenes[1]["image"] = "karma/sold/frames/01.jpg", ""
+    scenes[1]["motion"] = "Slow push in from the doorway as Helen stops with her suitcase, the buyer in the blue cardigan turns with the sweater, the memorial photo with black ribbon in the background"
     scenes[1]["motion_seconds"] = 5
     for s in scenes[2:4]:
         s.pop("file", None)
-    scenes[0]["sfx"] = [["Keys in a front door lock, the door swings open, a small shop bell rings inside a quiet house", 3.0, 0.35, "start"]]
+    scenes[1]["sfx"] = [["Keys in a front door lock, the door swings open, a small shop bell rings inside a quiet house", 3.0, 0.35, "start"]]
 
     by_sec = {}
     for s in scenes:
@@ -170,7 +170,7 @@ def main():
         ("short1", sid(1), sid(3, 1), "SHE CAME HOME|TO HER OWN FUNERAL", "She Came Home Early and Found Her Own Funeral Sale #shorts"),
         ("short2", sid(5), sid(5, 1), "WHO IS WEARING|MY FATHER'S WATCH?", "Her Daughter Sold Her Father's Watch. She Was Still Alive. #shorts"),
         ("short3", sid(12), sid(12, 1), "HER SON THOUGHT|SHE WAS DEAD", "Her Son Grieved Her for 4 Days. Then She Opened the Door. #shorts"),
-        ("short4", sid(17), sid(17, 1), "THE LITTLE GIRL|AND THE WATCH", "A Little Girl Bought Her Dead Father's Watch for $11 #shorts"),
+        ("short4", sid(17), sid(17, 1), "THE LITTLE GIRL|AND THE WATCH", "A Little Girl Bought Her Father's Watch for $11. Then Helen Told Her Its Story. #shorts"),
         ("short5", sid(19), sid(19, 1), "\"HELEN MERCER|IS ALIVE\"", "She Made Her Daughter Post the Truth in Front of Everyone #shorts"),
     ]
     for s in scenes:

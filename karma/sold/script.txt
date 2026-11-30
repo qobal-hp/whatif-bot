@@ -4,6 +4,7 @@ Read speaker dialogue and narration. Parentheses are performance notes. Brackets
 Cast: HELEN, 61, measured and dry. She gets more precise when she is hurt. CLAIRE, 37, charming under pressure, rapidly fills silence. NATE, 41, guarded and plainspoken. MARA, 55, a buyer with hearing aids and a blunt curiosity. DOT, 65, Helen's neighbor, warm and embarrassed when she realizes what she helped do. LUIS, 46, a moving crew lead, polite and practical. JO, 54, Claire's venue manager, firm and untheatrical. NARRATOR, intimate, steady.
 
 01 | IN LOVING MEMORY | cold open | Image 01
+NARRATOR: Helen Mercer had been away for ten days. She came home on a Sunday afternoon to a house full of strangers, a price tag on her bed... and her own photograph on the hall table, wrapped in a black ribbon.
 [Keys touch the lock. The front door is already open. A shop bell rings from inside Helen's house.]
 BUYER / MARA (warmly): She must've loved this sweater. The sleeves are worn right through.
 HELEN (still holding her suitcase): I do. That's why I keep wearing it.
@@ -221,13 +222,6 @@ CLAIRE (to Helen): You can't have them all stand there while I go through this.
 HELEN: Where would you like them to go?
 CLAIRE: Home. I'll call them.
 MARA: You didn't give the couple your number.
-[Claire's phone starts vibrating. She has it on the table face up. Helen sees NATE.]
-HELEN: You can answer that.
-CLAIRE: I don't know what to say to him.
-HELEN: You can start with who's here.
-[The vibration stops. In the new silence, a car door closes outside.]
-DOT (looking through the window): Helen. That's his truck.
-
 [A voice comes from the other end of the kitchen. Dot is standing beside the half-empty counter.]
 DOT: I know where she got the boxes. They were in my garage. She said you were helping her put things in storage.
 CLAIRE: That was what I meant to do with some of it.
@@ -241,6 +235,13 @@ DOT (stung now): I spent half a day telling people you were trying to do right b
 CLAIRE: I didn't ask you to do that.
 DOT: You didn't have to. You sat there with your head down and let me do it.
 [Dot takes her apron off. She folds it and sets it down. Then she stays beside Helen.]
+
+[Claire's phone starts vibrating. She has it on the table face up. Helen sees NATE.]
+HELEN: You can answer that.
+CLAIRE: I don't know what to say to him.
+HELEN: You can start with who's here.
+[The vibration stops. In the new silence, a car door closes outside.]
+DOT (looking through the window): Helen. That's his truck.
 
 12 | THE MAN ON THE PORCH | Image 06
 [Nate stands outside. He has a folded blanket for the door. Rain comes off the gutter in a steady narrow sheet.]
@@ -322,7 +323,7 @@ HELEN: You got out today.
 [Nate keeps his thumb in the dent. The door swings a few inches between them.]
 
 15 | THE DEPOSIT | Image 08
-[The hall beeps as Claire unlocks her phone. Nate hears a notification tone he knows.]
+[Claire's phone chimes as she unlocks it. Nate hears a notification tone he knows.]
 NATE: I got that sound on mine when you took the hundred.
 CLAIRE: There's a list. I can show you what came in.
 [She scrolls. Helen waits for her to stop.]
@@ -514,6 +515,15 @@ HELEN: I wanted you to bring a bag of ice to my birthday.
 CLAIRE: That's all?
 HELEN: There were eight people waiting for cold drinks. It would've helped.
 [Claire lets out one short surprised laugh. It vanishes. Mara pulls a chair out from the wall so Claire can sit.]
+HELEN: There's one more thing before anybody else sits down. Your key to this house.
+CLAIRE (stunned): Mom.
+HELEN: Put it on the hook. The one with the price on it.
+[Claire works the key off her ring. It takes her three tries. She hangs it on the hook by the door, beside the torn yellow sticker.]
+CLAIRE (barely audible): For how long?
+HELEN: Until the last person in that notebook has their money back. Then you can knock. I'll open the door.
+NATE (quietly): And the emergency contact at her doctor's office. That's you, isn't it?
+CLAIRE: I'll call them tomorrow.
+HELEN: I already know the number. I'll call them myself.
 
 22 | IN THIS ROOM | Image 09
 CLAIRE (to the four waiting buyers, nervous): I can call each of you tomorrow with an update, if that's okay. Could we do the rest privately? People have been here a long time.
@@ -595,5 +605,7 @@ NATE (softly): Have you got a spare pillow?
 HELEN: Probably. Check the bed. They hadn't got that far.
 [He looks back at her. She is already reaching for his cup.]
 NARRATOR: The door stayed where it had always been. Before Helen turned out the kitchen light, there were two cups upside down on the rack. She left his on the side he used to reach for.
+NARRATOR: Claire paid back the last buyer in March. She knocked. Helen opened the door... and there was a bag of ice on the step.
+NARRATOR: Some debts are paid in money. The rest are paid one honest sentence at a time. If this story stayed with you, tell us in the comments: would you have opened the door?
 [Hold on the small pencil mark. Fade out.]
 END.

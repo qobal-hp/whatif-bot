@@ -54,35 +54,35 @@
    "tension"
   ],
   [
-   "t012",
+   "t013",
    "wonder"
   ],
   [
-   "t025",
+   "t026",
    "tension"
   ],
   [
-   "t038",
+   "t039",
    "wonder"
   ],
   [
-   "t049",
+   "t050",
    "tension"
   ],
   [
-   "t057",
+   "t058",
    "wonder"
   ],
   [
-   "t064",
+   "t065",
    "tension"
   ],
   [
-   "t074",
+   "t075",
    "wonder"
   ],
   [
-   "t086",
+   "t088",
    "wonder"
   ]
  ],
@@ -107,27 +107,27 @@
    "house"
   ],
   [
-   "t012",
+   "t013",
    "kitchen"
   ],
   [
-   "t017",
+   "t018",
    "house"
   ],
   [
-   "t038",
+   "t039",
    "rain"
   ],
   [
-   "t041",
+   "t042",
    "kitchen"
   ],
   [
-   "t057",
+   "t058",
    "house"
   ],
   [
-   "t081",
+   "t083",
    "kitchen"
   ]
  ],
@@ -139,6 +139,23 @@
    "lines": [
     [
      "NARRATOR",
+     "Helen Mercer had been away for ten days. She came home on a Sunday afternoon to a house full of strangers, a price tag on her bed... and her own photograph on the hall table, wrapped in a black ribbon."
+    ]
+   ],
+   "chars": [
+    "helen"
+   ],
+   "place": "",
+   "file": "karma/sold/frames/05.jpg",
+   "image": "",
+   "motion": "Slow push in on Helen's face as she stares at her own framed memorial portrait with a black ribbon, her hand tightening on the frame",
+   "motion_seconds": 5
+  },
+  {
+   "id": "t002",
+   "lines": [
+    [
+     "NARRATOR",
      "Keys touch the lock. The front door is already open. A shop bell rings from inside Helen's house."
     ]
    ],
@@ -146,8 +163,8 @@
     "helen"
    ],
    "place": "",
-   "file": "karma/sold/frames/01.jpg",
    "image": "",
+   "file": "karma/sold/frames/01.jpg",
    "motion": "Slow push in from the doorway as Helen stops with her suitcase, the buyer in the blue cardigan turns with the sweater, the memorial photo with black ribbon in the background",
    "motion_seconds": 5,
    "sfx": [
@@ -160,7 +177,7 @@
    ]
   },
   {
-   "id": "t002",
+   "id": "t003",
    "lines": [
     [
      "MARA",
@@ -171,13 +188,10 @@
     "mara"
    ],
    "place": "",
-   "image": "",
-   "file": "karma/sold/frames/05.jpg",
-   "motion": "Slow push in on Helen's face as she stares at her own framed memorial portrait with a black ribbon, her hand tightening on the frame",
-   "motion_seconds": 5
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Mara speaks, emotional and intimate. Restrained, realistic emotion."
   },
   {
-   "id": "t003",
+   "id": "t004",
    "lines": [
     [
      "HELEN",
@@ -188,10 +202,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen speaks, emotional and intimate. Restrained, realistic emotion."
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen speaks, emotional and intimate. Restrained, realistic emotion."
   },
   {
-   "id": "t004",
+   "id": "t005",
    "lines": [
     [
      "NARRATOR",
@@ -202,10 +216,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Someone sets a china cup down. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Someone sets a china cup down. Restrained, realistic emotion."
   },
   {
-   "id": "t005",
+   "id": "t006",
    "lines": [
     [
      "CLAIRE",
@@ -216,10 +230,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire speaks, emotional and intimate. Restrained, realistic emotion."
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire speaks, emotional and intimate. Restrained, realistic emotion."
   },
   {
-   "id": "t006",
+   "id": "t007",
    "lines": [
     [
      "HELEN",
@@ -230,10 +244,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen speaks, emotional and intimate. Restrained, realistic emotion."
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen speaks, emotional and intimate. Restrained, realistic emotion."
   },
   {
-   "id": "t007",
+   "id": "t008",
    "lines": [
     [
      "CLAIRE",
@@ -287,7 +301,7 @@
    "cut": true
   },
   {
-   "id": "t008",
+   "id": "t009",
    "lines": [
     [
      "NARRATOR",
@@ -327,10 +341,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: A sticker peels. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: A sticker peels. Restrained, realistic emotion."
   },
   {
-   "id": "t009",
+   "id": "t010",
    "lines": [
     [
      "NARRATOR",
@@ -371,11 +385,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The beep of a reversing truck. Restrained, realistic emotion.",
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The beep of a reversing truck. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t010",
+   "id": "t011",
    "lines": [
     [
      "NARRATOR",
@@ -412,10 +426,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen takes the clipboard when he offers it. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen takes the clipboard when he offers it. Restrained, realistic emotion."
   },
   {
-   "id": "t011",
+   "id": "t012",
    "lines": [
     [
      "NARRATOR",
@@ -427,10 +441,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks up. Restrained, realistic emotion."
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks up. Restrained, realistic emotion."
   },
   {
-   "id": "t012",
+   "id": "t013",
    "lines": [
     [
      "NARRATOR",
@@ -487,7 +501,7 @@
    "cut": true
   },
   {
-   "id": "t013",
+   "id": "t014",
    "lines": [
     [
      "NARRATOR",
@@ -528,10 +542,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire runs her palms down her blouse. Restrained, realistic emotion."
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire runs her palms down her blouse. Restrained, realistic emotion."
   },
   {
-   "id": "t014",
+   "id": "t015",
    "lines": [
     [
      "NARRATOR",
@@ -579,11 +593,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Dot knocks once, then peeks into the kitchen. Restrained, realistic emotion.",
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Dot knocks once, then peeks into the kitchen. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t015",
+   "id": "t016",
    "lines": [
     [
      "DOT",
@@ -623,10 +637,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Dot opens the listing on her phone. Restrained, realistic emotion."
+   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Dot opens the listing on her phone. Restrained, realistic emotion."
   },
   {
-   "id": "t016",
+   "id": "t017",
    "lines": [
     [
      "NARRATOR",
@@ -642,10 +656,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire looks toward the living room. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire looks toward the living room. Restrained, realistic emotion."
   },
   {
-   "id": "t017",
+   "id": "t018",
    "lines": [
     [
      "NARRATOR",
@@ -691,7 +705,7 @@
    "cut": true
   },
   {
-   "id": "t018",
+   "id": "t019",
    "lines": [
     [
      "NARRATOR",
@@ -744,10 +758,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Mara puts the sweater on the table. Restrained, realistic emotion."
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Mara puts the sweater on the table. Restrained, realistic emotion."
   },
   {
-   "id": "t019",
+   "id": "t020",
    "lines": [
     [
      "NARRATOR",
@@ -780,10 +794,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire looks down at the emptied tin. Restrained, realistic emotion."
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire looks down at the emptied tin. Restrained, realistic emotion."
   },
   {
-   "id": "t020",
+   "id": "t021",
    "lines": [
     [
      "HELEN",
@@ -816,10 +830,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen takes the two keys down. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen takes the two keys down. Restrained, realistic emotion."
   },
   {
-   "id": "t021",
+   "id": "t022",
    "lines": [
     [
      "NARRATOR",
@@ -843,10 +857,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The woman smiles. Restrained, realistic emotion."
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The woman smiles. Restrained, realistic emotion."
   },
   {
-   "id": "t022",
+   "id": "t023",
    "lines": [
     [
      "NARRATOR",
@@ -887,11 +901,11 @@
     "aaron"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire scrolls through her phone. Restrained, realistic emotion.",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire scrolls through her phone. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t023",
+   "id": "t024",
    "lines": [
     [
      "NARRATOR",
@@ -924,10 +938,10 @@
     "aaron"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire hands her the phone. Restrained, realistic emotion."
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire hands her the phone. Restrained, realistic emotion."
   },
   {
-   "id": "t024",
+   "id": "t025",
    "lines": [
     [
      "NARRATOR",
@@ -955,10 +969,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The call ends. Restrained, realistic emotion."
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The call ends. Restrained, realistic emotion."
   },
   {
-   "id": "t025",
+   "id": "t026",
    "lines": [
     [
      "NARRATOR",
@@ -996,7 +1010,7 @@
    "cut": true
   },
   {
-   "id": "t026",
+   "id": "t027",
    "lines": [
     [
      "NARRATOR",
@@ -1032,10 +1046,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen slides a flyer flat on the table. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen slides a flyer flat on the table. Restrained, realistic emotion."
   },
   {
-   "id": "t027",
+   "id": "t028",
    "lines": [
     [
      "NARRATOR",
@@ -1047,10 +1061,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen sets the photograph face down. Restrained, realistic emotion."
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen sets the photograph face down. Restrained, realistic emotion."
   },
   {
-   "id": "t028",
+   "id": "t029",
    "lines": [
     [
      "NARRATOR",
@@ -1103,11 +1117,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The doorbell. Restrained, realistic emotion.",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The doorbell. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t029",
+   "id": "t030",
    "lines": [
     [
      "CLAIRE",
@@ -1136,10 +1150,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen turns slowly toward Claire. Restrained, realistic emotion."
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen turns slowly toward Claire. Restrained, realistic emotion."
   },
   {
-   "id": "t030",
+   "id": "t031",
    "lines": [
     [
      "NARRATOR",
@@ -1154,10 +1168,10 @@
     "jo"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Jo sets the blankets down anyway. Restrained, realistic emotion."
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Jo sets the blankets down anyway. Restrained, realistic emotion."
   },
   {
-   "id": "t031",
+   "id": "t032",
    "lines": [
     [
      "NARRATOR",
@@ -1198,11 +1212,11 @@
     "claire"
    ],
    "place": "",
-   "image": "Close-up in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: On the stairs, a mover holds a roll of packing tape. Restrained, realistic emotion.",
+   "image": "Wide shot in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: On the stairs, a mover holds a roll of packing tape. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t032",
+   "id": "t033",
    "lines": [
     [
      "HELEN",
@@ -1251,10 +1265,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Wide shot in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: Claire watches him leave. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: Claire watches him leave. Restrained, realistic emotion."
   },
   {
-   "id": "t033",
+   "id": "t034",
    "lines": [
     [
      "NARRATOR",
@@ -1265,10 +1279,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: Claire says nothing. Restrained, realistic emotion."
+   "image": "Medium shot in the front hall stairs and the open front door with a moving truck in the driveway, daytime. Moment: Claire says nothing. Restrained, realistic emotion."
   },
   {
-   "id": "t034",
+   "id": "t035",
    "lines": [
     [
      "NARRATOR",
@@ -1313,11 +1327,11 @@
     "claire"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen borrows a pencil from a volunteer at the front table. Restrained, realistic emotion.",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen borrows a pencil from a volunteer at the front table. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t035",
+   "id": "t036",
    "lines": [
     [
      "HELEN",
@@ -1330,6 +1344,82 @@
     [
      "MARA",
      "You didn't give the couple your number."
+    ],
+    [
+     "NARRATOR",
+     "A voice comes from the other end of the kitchen. Dot is standing beside the half-empty counter."
+    ],
+    [
+     "DOT",
+     "I know where she got the boxes. They were in my garage. She said you were helping her put things in storage."
+    ],
+    [
+     "CLAIRE",
+     "That was what I meant to do with some of it."
+    ],
+    [
+     "DOT",
+     "You asked if I still had a picture from Howard's funeral. I thought you were making your mom something."
+    ],
+    [
+     "HELEN",
+     "The picture you took of us by the flowers?"
+    ],
+    [
+     "DOT",
+     "The one of the table. The little ribbons and the glass with his name. I sent her three so she could find the one she needed."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "mara"
+   ],
+   "place": "",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: A voice comes from the other end of the kitchen. Restrained, realistic emotion."
+  },
+  {
+   "id": "t037",
+   "lines": [
+    [
+     "NARRATOR",
+     "Helen looks back at the black ribbon."
+    ],
+    [
+     "HELEN",
+     "You could've put a price on a dresser in a driveway, Claire. You built a whole room around this."
+    ],
+    [
+     "CLAIRE",
+     "When people thought someone died, they stopped trying to bargain. They'd say they wanted the family to get the right price."
+    ],
+    [
+     "DOT",
+     "[stung now] I spent half a day telling people you were trying to do right by your mother."
+    ],
+    [
+     "CLAIRE",
+     "I didn't ask you to do that."
+    ],
+    [
+     "DOT",
+     "You didn't have to. You sat there with your head down and let me do it."
+    ]
+   ],
+   "chars": [
+    "helen",
+    "claire",
+    "dot"
+   ],
+   "place": "",
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks back at the black ribbon. Restrained, realistic emotion."
+  },
+  {
+   "id": "t038",
+   "lines": [
+    [
+     "NARRATOR",
+     "Dot takes her apron off. She folds it and sets it down. Then she stays beside Helen."
     ],
     [
      "NARRATOR",
@@ -1354,93 +1444,18 @@
     [
      "DOT",
      "[looking through the window] Helen. That's his truck."
-    ],
-    [
-     "NARRATOR",
-     "A voice comes from the other end of the kitchen. Dot is standing beside the half-empty counter."
-    ],
-    [
-     "DOT",
-     "I know where she got the boxes. They were in my garage. She said you were helping her put things in storage."
-    ],
-    [
-     "CLAIRE",
-     "That was what I meant to do with some of it."
     ]
    ],
    "chars": [
     "helen",
-    "claire",
-    "mara"
-   ],
-   "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire's phone starts vibrating. Restrained, realistic emotion."
-  },
-  {
-   "id": "t036",
-   "lines": [
-    [
-     "DOT",
-     "You asked if I still had a picture from Howard's funeral. I thought you were making your mom something."
-    ],
-    [
-     "HELEN",
-     "The picture you took of us by the flowers?"
-    ],
-    [
-     "DOT",
-     "The one of the table. The little ribbons and the glass with his name. I sent her three so she could find the one she needed."
-    ],
-    [
-     "NARRATOR",
-     "Helen looks back at the black ribbon."
-    ],
-    [
-     "HELEN",
-     "You could've put a price on a dresser in a driveway, Claire. You built a whole room around this."
-    ],
-    [
-     "CLAIRE",
-     "When people thought someone died, they stopped trying to bargain. They'd say they wanted the family to get the right price."
-    ],
-    [
-     "DOT",
-     "[stung now] I spent half a day telling people you were trying to do right by your mother."
-    ],
-    [
-     "CLAIRE",
-     "I didn't ask you to do that."
-    ]
-   ],
-   "chars": [
     "dot",
-    "helen",
     "claire"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks back at the black ribbon. Restrained, realistic emotion."
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Dot takes her apron off. Restrained, realistic emotion."
   },
   {
-   "id": "t037",
-   "lines": [
-    [
-     "DOT",
-     "You didn't have to. You sat there with your head down and let me do it."
-    ],
-    [
-     "NARRATOR",
-     "Dot takes her apron off. She folds it and sets it down. Then she stays beside Helen."
-    ]
-   ],
-   "chars": [
-    "dot",
-    "helen"
-   ],
-   "place": "",
-   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Dot takes her apron off. Restrained, realistic emotion."
-  },
-  {
-   "id": "t038",
+   "id": "t039",
    "lines": [
     [
      "NARRATOR",
@@ -1481,7 +1496,7 @@
    "cut": true
   },
   {
-   "id": "t039",
+   "id": "t040",
    "lines": [
     [
      "NARRATOR",
@@ -1514,10 +1529,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the front porch in steady rain, water sheeting off a leaking gutter, grey afternoon light. Moment: Nate is trying to speak. Restrained, realistic emotion."
+   "image": "Medium shot in the front porch in steady rain, water sheeting off a leaking gutter, grey afternoon light. Moment: Nate is trying to speak. Restrained, realistic emotion."
   },
   {
-   "id": "t040",
+   "id": "t041",
    "lines": [
     [
      "NARRATOR",
@@ -1550,10 +1565,10 @@
     "nate"
    ],
    "place": "",
-   "image": "Medium shot in the front porch in steady rain, water sheeting off a leaking gutter, grey afternoon light. Moment: Helen looks back. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in the front porch in steady rain, water sheeting off a leaking gutter, grey afternoon light. Moment: Helen looks back. Restrained, realistic emotion."
   },
   {
-   "id": "t041",
+   "id": "t042",
    "lines": [
     [
      "NARRATOR",
@@ -1586,7 +1601,7 @@
    "cut": true
   },
   {
-   "id": "t042",
+   "id": "t043",
    "lines": [
     [
      "NARRATOR",
@@ -1631,10 +1646,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He studies the notch again. Restrained, realistic emotion."
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He studies the notch again. Restrained, realistic emotion."
   },
   {
-   "id": "t043",
+   "id": "t044",
    "lines": [
     [
      "NARRATOR",
@@ -1659,10 +1674,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen grips the edge of the counter. Restrained, realistic emotion."
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen grips the edge of the counter. Restrained, realistic emotion."
   },
   {
-   "id": "t044",
+   "id": "t045",
    "lines": [
     [
      "CLAIRE",
@@ -1711,11 +1726,11 @@
     "nate"
    ],
    "place": "",
-   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire opens her mouth. Restrained, realistic emotion.",
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire opens her mouth. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t045",
+   "id": "t046",
    "lines": [
     [
      "CLAIRE",
@@ -1756,10 +1771,10 @@
     "dot"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire searches. Restrained, realistic emotion."
+   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire searches. Restrained, realistic emotion."
   },
   {
-   "id": "t046",
+   "id": "t047",
    "lines": [
     [
      "NARRATOR",
@@ -1795,10 +1810,10 @@
     "nate"
    ],
    "place": "",
-   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen nods slightly, taking in how long her daughter has kept this inventory. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen nods slightly, taking in how long her daughter has kept this inventory. Restrained, realistic emotion."
   },
   {
-   "id": "t047",
+   "id": "t048",
    "lines": [
     [
      "NARRATOR",
@@ -1843,10 +1858,10 @@
     "nate"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: A small laugh, this time shared. Restrained, realistic emotion."
+   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: A small laugh, this time shared. Restrained, realistic emotion."
   },
   {
-   "id": "t048",
+   "id": "t049",
    "lines": [
     [
      "NARRATOR",
@@ -1857,14 +1872,14 @@
     "nate"
    ],
    "place": "",
-   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate keeps his thumb in the dent. Restrained, realistic emotion."
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate keeps his thumb in the dent. Restrained, realistic emotion."
   },
   {
-   "id": "t049",
+   "id": "t050",
    "lines": [
     [
      "NARRATOR",
-     "The hall beeps as Claire unlocks her phone. Nate hears a notification tone he knows."
+     "Claire's phone chimes as she unlocks it. Nate hears a notification tone he knows."
     ],
     [
      "NATE",
@@ -1914,7 +1929,7 @@
    "cut": true
   },
   {
-   "id": "t050",
+   "id": "t051",
    "lines": [
     [
      "NARRATOR",
@@ -1971,10 +1986,10 @@
     "nate"
    ],
    "place": "",
-   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire hears herself. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire hears herself. Restrained, realistic emotion."
   },
   {
-   "id": "t051",
+   "id": "t052",
    "lines": [
     [
      "NARRATOR",
@@ -1985,10 +2000,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire puts both hands flat on the counter. Restrained, realistic emotion."
+   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire puts both hands flat on the counter. Restrained, realistic emotion."
   },
   {
-   "id": "t052",
+   "id": "t053",
    "lines": [
     [
      "NATE",
@@ -2025,11 +2040,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate speaks, tense and quiet. Restrained, realistic emotion.",
+   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate speaks, tense and quiet. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t053",
+   "id": "t054",
    "lines": [
     [
      "NARRATOR",
@@ -2058,10 +2073,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire doesn't answer. Restrained, realistic emotion."
+   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire doesn't answer. Restrained, realistic emotion."
   },
   {
-   "id": "t054",
+   "id": "t055",
    "lines": [
     [
      "NARRATOR",
@@ -2114,10 +2129,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate reaches into his jacket, takes out his receipt, and lays it on the counter between them. Restrained, realistic emotion."
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Nate reaches into his jacket, takes out his receipt, and lays it on the counter between them. Restrained, realistic emotion."
   },
   {
-   "id": "t055",
+   "id": "t056",
    "lines": [
     [
      "NARRATOR",
@@ -2150,10 +2165,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire takes an uneven breath. Restrained, realistic emotion."
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Claire takes an uneven breath. Restrained, realistic emotion."
   },
   {
-   "id": "t056",
+   "id": "t057",
    "lines": [
     [
      "NARRATOR",
@@ -2166,10 +2181,10 @@
     "nate"
    ],
    "place": "",
-   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: She turns her back to them, one hand across her mouth. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: She turns her back to them, one hand across her mouth. Restrained, realistic emotion."
   },
   {
-   "id": "t057",
+   "id": "t058",
    "lines": [
     [
      "NARRATOR",
@@ -2206,11 +2221,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Aaron appears at the sliding door with his daughter, Ella. Restrained, realistic emotion.",
+   "image": "Medium shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Aaron appears at the sliding door with his daughter, Ella. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t058",
+   "id": "t059",
    "lines": [
     [
      "NARRATOR",
@@ -2250,10 +2265,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: The girl smirks. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: The girl smirks. Restrained, realistic emotion."
   },
   {
-   "id": "t059",
+   "id": "t060",
    "lines": [
     [
      "NARRATOR",
@@ -2290,10 +2305,10 @@
     "aaron"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Helen adds a single. Restrained, realistic emotion."
+   "image": "Medium two-shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Helen adds a single. Restrained, realistic emotion."
   },
   {
-   "id": "t060",
+   "id": "t061",
    "lines": [
     [
      "NARRATOR",
@@ -2334,10 +2349,10 @@
     "aaron"
    ],
    "place": "",
-   "image": "Medium two-shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Aaron and Ella leave. Restrained, realistic emotion."
+   "image": "Close-up in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: Aaron and Ella leave. Restrained, realistic emotion."
   },
   {
-   "id": "t061",
+   "id": "t062",
    "lines": [
     [
      "NARRATOR",
@@ -2381,10 +2396,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Close-up in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: The smile has gone. Restrained, realistic emotion."
+   "image": "Wide shot in the dining table in the burgundy living room, warm lamp light, late afternoon. Moment: The smile has gone. Restrained, realistic emotion."
   },
   {
-   "id": "t062",
+   "id": "t063",
    "lines": [
     [
      "NARRATOR",
@@ -2421,11 +2436,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Luis comes in with the sewing machine. Restrained, realistic emotion.",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Luis comes in with the sewing machine. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t063",
+   "id": "t064",
    "lines": [
     [
      "NARRATOR",
@@ -2474,10 +2489,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: He goes to find them. Restrained, realistic emotion."
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: He goes to find them. Restrained, realistic emotion."
   },
   {
-   "id": "t064",
+   "id": "t065",
    "lines": [
     [
      "NARRATOR",
@@ -2493,11 +2508,11 @@
     "claire"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The teal armchair is back in its place. Restrained, realistic emotion.",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The teal armchair is back in its place. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t065",
+   "id": "t066",
    "lines": [
     [
      "NARRATOR",
@@ -2538,10 +2553,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Several buyers look at their slips. Restrained, realistic emotion."
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Several buyers look at their slips. Restrained, realistic emotion."
   },
   {
-   "id": "t066",
+   "id": "t067",
    "lines": [
     [
      "NARRATOR",
@@ -2578,10 +2593,10 @@
     "nate"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire glances at the hall. Restrained, realistic emotion."
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire glances at the hall. Restrained, realistic emotion."
   },
   {
-   "id": "t067",
+   "id": "t068",
    "lines": [
     [
      "NARRATOR",
@@ -2602,10 +2617,10 @@
     "mara"
    ],
    "place": "",
-   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: She stops. Restrained, realistic emotion."
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: She stops. Restrained, realistic emotion."
   },
   {
-   "id": "t068",
+   "id": "t069",
    "lines": [
     [
      "NARRATOR",
@@ -2634,11 +2649,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Jo pulls a chair away from the wall. Restrained, realistic emotion.",
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Jo pulls a chair away from the wall. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t069",
+   "id": "t070",
    "lines": [
     [
      "NARRATOR",
@@ -2666,10 +2681,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: She gestures toward Mara, who has an old receipt book and a pen. Restrained, realistic emotion."
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: She gestures toward Mara, who has an old receipt book and a pen. Restrained, realistic emotion."
   },
   {
-   "id": "t070",
+   "id": "t071",
    "lines": [
     [
      "NARRATOR",
@@ -2717,10 +2732,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Everyone looks at Helen. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Everyone looks at Helen. Restrained, realistic emotion."
   },
   {
-   "id": "t071",
+   "id": "t072",
    "lines": [
     [
      "NARRATOR",
@@ -2752,10 +2767,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks up. Restrained, realistic emotion."
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks up. Restrained, realistic emotion."
   },
   {
-   "id": "t072",
+   "id": "t073",
    "lines": [
     [
      "NARRATOR",
@@ -2800,10 +2815,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks at Luis through the open doorway. Restrained, realistic emotion."
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen looks at Luis through the open doorway. Restrained, realistic emotion."
   },
   {
-   "id": "t073",
+   "id": "t074",
    "lines": [
     [
      "NARRATOR",
@@ -2815,10 +2830,10 @@
     "luis"
    ],
    "place": "",
-   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Luis nods. Restrained, realistic emotion."
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Luis nods. Restrained, realistic emotion."
   },
   {
-   "id": "t074",
+   "id": "t075",
    "lines": [
     [
      "NARRATOR",
@@ -2851,7 +2866,7 @@
    "cut": true
   },
   {
-   "id": "t075",
+   "id": "t076",
    "lines": [
     [
      "NARRATOR",
@@ -2876,6 +2891,18 @@
     [
      "NARRATOR",
      "Claire lets out one short surprised laugh. It vanishes. Mara pulls a chair out from the wall so Claire can sit."
+    ],
+    [
+     "HELEN",
+     "There's one more thing before anybody else sits down. Your key to this house."
+    ],
+    [
+     "CLAIRE",
+     "[stunned] Mom."
+    ],
+    [
+     "HELEN",
+     "Put it on the hook. The one with the price on it."
     ]
    ],
    "chars": [
@@ -2884,10 +2911,46 @@
     "mara"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire looks up. Restrained, realistic emotion."
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire looks up. Restrained, realistic emotion."
   },
   {
-   "id": "t076",
+   "id": "t077",
+   "lines": [
+    [
+     "NARRATOR",
+     "Claire works the key off her ring. It takes her three tries. She hangs it on the hook by the door, beside the torn yellow sticker."
+    ],
+    [
+     "CLAIRE",
+     "[barely audible] For how long?"
+    ],
+    [
+     "HELEN",
+     "Until the last person in that notebook has their money back. Then you can knock. I'll open the door."
+    ],
+    [
+     "NATE",
+     "[quietly] And the emergency contact at her doctor's office. That's you, isn't it?"
+    ],
+    [
+     "CLAIRE",
+     "I'll call them tomorrow."
+    ],
+    [
+     "HELEN",
+     "I already know the number. I'll call them myself."
+    ]
+   ],
+   "chars": [
+    "claire",
+    "helen",
+    "nate"
+   ],
+   "place": "",
+   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Claire works the key off her ring. Restrained, realistic emotion."
+  },
+  {
+   "id": "t078",
    "lines": [
     [
      "CLAIRE",
@@ -2915,11 +2978,11 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: A woman with a folded receipt gets up. Restrained, realistic emotion.",
+   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: A woman with a folded receipt gets up. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t077",
+   "id": "t079",
    "lines": [
     [
      "NARRATOR",
@@ -2948,10 +3011,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The woman sits beside her. Restrained, realistic emotion."
+   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: The woman sits beside her. Restrained, realistic emotion."
   },
   {
-   "id": "t078",
+   "id": "t080",
    "lines": [
     [
      "NARRATOR",
@@ -2988,10 +3051,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Medium two-shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Dot removes the ribbon and sets the frame down. Restrained, realistic emotion."
+   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Dot removes the ribbon and sets the frame down. Restrained, realistic emotion."
   },
   {
-   "id": "t079",
+   "id": "t081",
    "lines": [
     [
      "NARRATOR",
@@ -3019,10 +3082,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Close-up in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: He takes the glass back and goes. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: He takes the glass back and goes. Restrained, realistic emotion."
   },
   {
-   "id": "t080",
+   "id": "t082",
    "lines": [
     [
      "NARRATOR",
@@ -3034,10 +3097,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Wide shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen listens until Claire says her own name a second time, spelling it out. Restrained, realistic emotion."
+   "image": "Medium shot in the burgundy-walled living room and front hall of Helen's modest American house, oak trim, estate-sale price tags on furniture, daytime. Moment: Helen listens until Claire says her own name a second time, spelling it out. Restrained, realistic emotion."
   },
   {
-   "id": "t081",
+   "id": "t083",
    "lines": [
     [
      "NARRATOR",
@@ -3086,11 +3149,11 @@
     "nate"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen joins Nate in the kitchen while Claire works through the last receipt. Restrained, realistic emotion.",
+   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: Helen joins Nate in the kitchen while Claire works through the last receipt. Restrained, realistic emotion.",
    "cut": true
   },
   {
-   "id": "t082",
+   "id": "t084",
    "lines": [
     [
      "NATE",
@@ -3126,10 +3189,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Medium shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He takes her phone and types. Restrained, realistic emotion."
+   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He takes her phone and types. Restrained, realistic emotion."
   },
   {
-   "id": "t083",
+   "id": "t085",
    "lines": [
     [
      "NARRATOR",
@@ -3162,10 +3225,10 @@
     "nate"
    ],
    "place": "",
-   "image": "Detail insert shot with faces partly visible in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He hands her a cup. Restrained, realistic emotion."
+   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He hands her a cup. Restrained, realistic emotion."
   },
   {
-   "id": "t084",
+   "id": "t086",
    "lines": [
     [
      "NARRATOR",
@@ -3206,10 +3269,10 @@
     "mara"
    ],
    "place": "",
-   "image": "Medium two-shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: From the other room, Claire asks Mara to check a number. Restrained, realistic emotion."
+   "image": "Wide shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: From the other room, Claire asks Mara to check a number. Restrained, realistic emotion."
   },
   {
-   "id": "t085",
+   "id": "t087",
    "lines": [
     [
      "NARRATOR",
@@ -3220,10 +3283,10 @@
     "helen"
    ],
    "place": "",
-   "image": "Close-up in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He smiles. Restrained, realistic emotion."
+   "image": "Over-the-shoulder shot in Helen's modest cream kitchen with an oak pantry door, half-empty counters, daytime. Moment: He smiles. Restrained, realistic emotion."
   },
   {
-   "id": "t086",
+   "id": "t088",
    "lines": [
     [
      "NARRATOR",
@@ -3260,7 +3323,7 @@
    "cut": true
   },
   {
-   "id": "t087",
+   "id": "t089",
    "lines": [
     [
      "NARRATOR",
@@ -3305,10 +3368,10 @@
     "claire"
    ],
    "place": "",
-   "image": "Over-the-shoulder shot in Helen's cream kitchen at dusk, warm window light, the oak pantry door. Moment: She holds up the pencil. Restrained, realistic emotion."
+   "image": "Detail insert shot with faces partly visible in Helen's cream kitchen at dusk, warm window light, the oak pantry door. Moment: She holds up the pencil. Restrained, realistic emotion."
   },
   {
-   "id": "t088",
+   "id": "t090",
    "lines": [
     [
      "NARRATOR",
@@ -3317,13 +3380,22 @@
     [
      "NARRATOR",
      "The door stayed where it had always been. Before Helen turned out the kitchen light, there were two cups upside down on the rack. She left his on the side he used to reach for."
+    ],
+    [
+     "NARRATOR",
+     "Claire paid back the last buyer in March. She knocked. Helen opened the door... and there was a bag of ice on the step."
+    ],
+    [
+     "NARRATOR",
+     "Some debts are paid in money. The rest are paid one honest sentence at a time. If this story stayed with you, tell us in the comments: would you have opened the door?"
     ]
    ],
    "chars": [
-    "helen"
+    "helen",
+    "claire"
    ],
    "place": "",
-   "image": "Medium shot in Helen's cream kitchen at dusk, warm window light, the oak pantry door. Moment: He looks back at her. Restrained, realistic emotion."
+   "image": "Medium two-shot in Helen's cream kitchen at dusk, warm window light, the oak pantry door. Moment: He looks back at her. Restrained, realistic emotion."
   }
  ],
  "thumbnail_file": "karma/sold/thumb.jpg",
@@ -3349,35 +3421,35 @@
   {
    "id": "short1",
    "from": "t001",
-   "to": "t010",
+   "to": "t011",
    "title": "SHE CAME HOME|TO HER OWN FUNERAL",
    "youtube_title": "She Came Home Early and Found Her Own Funeral Sale #shorts"
   },
   {
    "id": "short2",
-   "from": "t014",
-   "to": "t015",
+   "from": "t015",
+   "to": "t016",
    "title": "WHO IS WEARING|MY FATHER'S WATCH?",
    "youtube_title": "Her Daughter Sold Her Father's Watch. She Was Still Alive. #shorts"
   },
   {
    "id": "short3",
-   "from": "t038",
-   "to": "t039",
+   "from": "t039",
+   "to": "t040",
    "title": "HER SON THOUGHT|SHE WAS DEAD",
    "youtube_title": "Her Son Grieved Her for 4 Days. Then She Opened the Door. #shorts"
   },
   {
    "id": "short4",
-   "from": "t057",
-   "to": "t058",
+   "from": "t058",
+   "to": "t059",
    "title": "THE LITTLE GIRL|AND THE WATCH",
-   "youtube_title": "A Little Girl Bought Her Dead Father's Watch for $11 #shorts"
+   "youtube_title": "A Little Girl Bought Her Father's Watch for $11. Then Helen Told Her Its Story. #shorts"
   },
   {
    "id": "short5",
-   "from": "t064",
-   "to": "t065",
+   "from": "t065",
+   "to": "t066",
    "title": "\"HELEN MERCER|IS ALIVE\"",
    "youtube_title": "She Made Her Daughter Post the Truth in Front of Everyone #shorts"
   }
