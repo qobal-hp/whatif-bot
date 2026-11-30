@@ -180,7 +180,7 @@ def main():
         "resolution": "2K", "music": music, "places": {}, "ambiences": ambiences, "ambience": ambience, "tail": 3.0,
         "captions": False, "scenes": scenes, "thumbnail_file": "karma/sold/thumb.jpg",
         "youtube": {
-            "title": title, "category": "24",
+            "title": title, "category": "24", "long_url": "https://youtu.be/duK4YeoCmKE", "long_label": "🎬 Full story",
             "description": ("Helen Mercer came home from a ten-day trip and walked into an estate sale. Strangers were buying her bed, "
                             "her kettle, her father's watch. Next to the coffee sat her own photograph, wrapped in a black ribbon.\n\n"
                             "Her daughter had told everyone she was dead. Her son had believed it.\n\n"
