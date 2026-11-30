@@ -18,6 +18,9 @@ on:
       output_branch:
         description: Branch the result is pushed to
         default: karma-output
+      music_run:
+        description: Take the tension/wonder music tracks from this earlier run's assets
+        default: ""
       render_only:
         description: Only render the assets of assets_run again (no new voices, pictures or music)
         type: boolean
@@ -65,10 +68,20 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install --quiet fal-client
           python karma/generate_drama.py "${{ inputs.spec }}"
+      - name: Music from an earlier run
+        if: inputs.music_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: assets
+          path: /tmp/oldrun
+          run-id: ${{ inputs.music_run }}
+          github-token: ${{ github.token }}
       - name: Add background music
-        if: ${{ !inputs.render_only }}
         run: |
-          if git fetch -q origin music-output; then
+          if [ -f /tmp/oldrun/assets/music_tension.mp3 ]; then
+            cp /tmp/oldrun/assets/music_tension.mp3 /tmp/oldrun/assets/music_wonder.mp3 video/public/assets/
+            python3 pipeline/add_music.py "${{ inputs.spec }}" video/public/props.json
+          elif [ "${{ inputs.render_only }}" != true ] && git fetch -q origin music-output && git cat-file -e FETCH_HEAD:music/tension.mp3; then
             for t in tension wonder; do
               git show "FETCH_HEAD:music/$t.mp3" > "/tmp/$t.mp3"
               len=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "/tmp/$t.mp3")
