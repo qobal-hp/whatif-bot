@@ -349,6 +349,9 @@ def sounds(spec, times, line_starts, total):
 
 def main():
     spec = json.loads(Path(sys.argv[1]).read_text())
+    if spec.get("image_model") and hasattr(fal_client, "IMAGE_MODEL"):  # e.g. the cheaper model for Spanish editions
+        fal_client.IMAGE_MODEL = spec["image_model"]
+        print(f"Image model: {spec['image_model']}")
     ASSETS.mkdir(parents=True, exist_ok=True)
     tmp = ROOT / "karma" / ".tmp"
     tmp.mkdir(exist_ok=True)
