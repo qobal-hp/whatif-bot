@@ -1,0 +1,41 @@
+{
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [
+   "biblia",
+   "biblia en español",
+   "versículo",
+   "reina valera 1909",
+   "palabra de dios",
+   "shorts"
+  ],
+  "category": "27",
+  "language": "es",
+  "channel_title": "Sleep with Bible",
+  "long_url": "LONG_URL",
+  "shorts_description": "Lectura de la Biblia Reina-Valera 1909 con música suave. 🙏\n\n#biblia #shorts #palabradedios"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "youtube_title": "Oye, Israel: la oración que Moisés dejó en cada casa | Deuteronomio 6:4-9 #shorts"
+  },
+  {
+   "id": "short2",
+   "youtube_title": "No solo de pan vivirá el hombre | Deuteronomio 8:2-5 #shorts"
+  },
+  {
+   "id": "short3",
+   "youtube_title": "Moisés rompió las tablas delante de todos | Deuteronomio 9:15-17 #shorts"
+  },
+  {
+   "id": "short4",
+   "youtube_title": "Si lo buscas de todo corazón, lo hallarás | Deuteronomio 4:29-31 #shorts"
+  },
+  {
+   "id": "short5",
+   "youtube_title": "Abre tu mano al pobre | Deuteronomio 15:7-11 #shorts"
+  }
+ ]
+}

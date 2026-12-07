@@ -1,0 +1,59 @@
+{
+ "script": "biblia/deuteronomio01_17.txt",
+ "voice": "es-US-Chirp3-HD-Charon",
+ "verse_voice": "es-US-Chirp3-HD-Charon",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Deuteronomio 6:4-9",
+   "images": [
+    "cap06",
+    "cap05"
+   ],
+   "hook": "OYE, ISRAEL",
+   "interpretation": "Estas palabras, el Shemá, se volvieron la oración diaria de Israel. Moisés no las dejó para el templo: las puso en la mesa, en el camino, al acostarse y al levantarse. La fe se aprende en casa, en las conversaciones de todos los días, y se repite hasta que queda escrita en el corazón."
+  },
+  {
+   "id": "short2",
+   "passage": "Deuteronomio 8:2-5",
+   "images": [
+    "cap08",
+    "cap02"
+   ],
+   "hook": "NO SOLO DE PAN",
+   "interpretation": "Cuarenta años de desierto no fueron un castigo sin sentido. Dios usó el hambre y el maná para enseñar que la vida depende de su palabra. Jesús citó este mismo versículo en su propio desierto. Lo que hoy te falta puede ser el lugar donde aprendes a confiar."
+  },
+  {
+   "id": "short3",
+   "passage": "Deuteronomio 9:15-17",
+   "images": [
+    "cap09",
+    "cap10"
+   ],
+   "hook": "LAS TABLAS ROTAS",
+   "interpretation": "Moisés bajó del monte con la ley escrita por el dedo de Dios y encontró al pueblo adorando un becerro de oro. Rompió las tablas delante de todos. Pero la historia no termina ahí: Dios le pidió labrar tablas nuevas. Después de la caída, Dios vuelve a escribir."
+  },
+  {
+   "id": "short4",
+   "passage": "Deuteronomio 4:29-31",
+   "images": [
+    "cap04",
+    "cap03"
+   ],
+   "hook": "SI LO BUSCARES",
+   "interpretation": "Moisés sabía que el pueblo se alejaría algún día. Por eso dejó esta promesa: aun desde la tribulación, quien busque a Dios con todo su corazón lo hallará. Dios no olvida su pacto. Ninguna distancia es demasiado grande para volver."
+  },
+  {
+   "id": "short5",
+   "passage": "Deuteronomio 15:7-11",
+   "images": [
+    "cap15",
+    "cap14"
+   ],
+   "hook": "ABRE TU MANO",
+   "interpretation": "Cada siete años las deudas se perdonaban, y Dios advirtió contra el corazón que calcula: «falta poco para el año de la remisión». La ley pedía abrir la mano al pobre sin tristeza. La generosidad no es lo que sobra, es la forma en que el pueblo de Dios refleja su bondad."
+  }
+ ]
+}
