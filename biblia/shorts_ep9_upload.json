@@ -1,0 +1,41 @@
+{
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [
+   "biblia",
+   "biblia en español",
+   "versículo",
+   "reina valera 1909",
+   "palabra de dios",
+   "shorts"
+  ],
+  "category": "27",
+  "language": "es",
+  "channel_title": "Sleep with Bible",
+  "long_url": "LONG_URL",
+  "shorts_description": "Lectura de la Biblia Reina-Valera 1909 con música suave. 🙏\n\n#biblia #shorts #palabradedios"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "youtube_title": "Escoge la vida: el último ruego de Moisés | Deuteronomio 30:15-20 #shorts"
+  },
+  {
+   "id": "short2",
+   "youtube_title": "No temas: Dios va delante de ti | Deuteronomio 31:3-8 #shorts"
+  },
+  {
+   "id": "short3",
+   "youtube_title": "Moisés vio la tierra prometida, pero no entró | Deuteronomio 34:1-7 #shorts"
+  },
+  {
+   "id": "short4",
+   "youtube_title": "Bendito serás al entrar y al salir | Deuteronomio 28:1-6 #shorts"
+  },
+  {
+   "id": "short5",
+   "youtube_title": "Como el águila que lleva a sus polluelos | Deuteronomio 32:7-12 #shorts"
+  }
+ ]
+}

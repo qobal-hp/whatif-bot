@@ -1,0 +1,59 @@
+{
+ "script": "biblia/deuteronomio18_34.txt",
+ "voice": "es-US-Chirp3-HD-Gacrux",
+ "verse_voice": "es-US-Chirp3-HD-Gacrux",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Deuteronomio 30:15-20",
+   "images": [
+    "cap13",
+    "cap12"
+   ],
+   "hook": "ESCOGE LA VIDA",
+   "interpretation": "Al final de su vida, Moisés no dio al pueblo una lista más de reglas. Les puso delante dos caminos y les rogó: escoge la vida. Amar a Dios, escuchar su voz y aferrarse a él no es una carga; es la vida misma. Cada día vuelve a presentarse esa misma elección."
+  },
+  {
+   "id": "short2",
+   "passage": "Deuteronomio 31:3-8",
+   "images": [
+    "cap14",
+    "cap13"
+   ],
+   "hook": "ESFUÉRZATE Y SÉ VALIENTE",
+   "interpretation": "Moisés no entraría en la tierra. Josué tendría que guiar al pueblo sin él. Por eso estas palabras no son un discurso de victoria, sino de confianza: Dios irá delante, no te dejará ni te desamparará. El valor no nace de sentirse fuerte, sino de saber quién va contigo."
+  },
+  {
+   "id": "short3",
+   "passage": "Deuteronomio 34:1-7",
+   "images": [
+    "cap17",
+    "cap16"
+   ],
+   "hook": "LA DESPEDIDA DE MOISÉS",
+   "interpretation": "Desde el monte Nebo, Moisés vio toda la tierra prometida, pero no entró en ella. Murió a los ciento veinte años, con la vista clara y las fuerzas enteras, y Dios mismo lo sepultó. Una vida entera de camino terminó con una mirada a la promesa cumplida para otros."
+  },
+  {
+   "id": "short4",
+   "passage": "Deuteronomio 28:1-6",
+   "images": [
+    "cap11",
+    "cap10"
+   ],
+   "hook": "BENDITO SERÁS",
+   "interpretation": "Estas bendiciones fueron proclamadas desde el monte Gerizim, con todo el pueblo escuchando. Bendito en la ciudad y en el campo, al entrar y al salir. Dios quería que su pueblo entendiera que toda la vida, hasta lo más cotidiano, puede estar bajo su bendición."
+  },
+  {
+   "id": "short5",
+   "passage": "Deuteronomio 32:7-12",
+   "images": [
+    "cap15",
+    "cap16"
+   ],
+   "hook": "COMO EL ÁGUILA",
+   "interpretation": "En su último cántico, Moisés comparó a Dios con un águila que despierta su nidada, revolotea sobre sus polluelos y los lleva sobre sus alas. Así guió a Israel por el desierto. A veces Dios mueve el nido para enseñarnos a volar, pero nunca deja de sostenernos."
+  }
+ ]
+}
