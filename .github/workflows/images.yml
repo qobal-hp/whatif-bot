@@ -28,6 +28,7 @@ jobs:
           python pipeline/make_images.py "${{ inputs.list }}" /tmp/images
           ls -la /tmp/images
       - name: Publish to the image-output branch
+        if: always()  # keep whatever was made even if some images failed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
