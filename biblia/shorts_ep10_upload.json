@@ -1,0 +1,41 @@
+{
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [
+   "biblia",
+   "biblia en español",
+   "versículo",
+   "reina valera 1909",
+   "palabra de dios",
+   "shorts"
+  ],
+  "category": "27",
+  "language": "es",
+  "channel_title": "Sleep with Bible",
+  "long_url": "LONG_URL",
+  "shorts_description": "Lectura de la Biblia Reina-Valera 1909 con música suave. 🙏\n\n#biblia #shorts #palabradedios"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "youtube_title": "Esfuérzate y sé valiente: la promesa a Josué | Josué 1:5-9 #shorts"
+  },
+  {
+   "id": "short2",
+   "youtube_title": "Así cayeron los muros de Jericó | Josué 6:15-20 #shorts"
+  },
+  {
+   "id": "short3",
+   "youtube_title": "El río se detuvo cuando dieron el primer paso | Josué 3:13-17 #shorts"
+  },
+  {
+   "id": "short4",
+   "youtube_title": "El día en que el sol se detuvo | Josué 10:8-14 #shorts"
+  },
+  {
+   "id": "short5",
+   "youtube_title": "Yo y mi casa serviremos a Jehová | Josué 24:14-18 #shorts"
+  }
+ ]
+}

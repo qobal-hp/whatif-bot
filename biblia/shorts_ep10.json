@@ -1,0 +1,59 @@
+{
+ "script": "biblia/josue01_24.txt",
+ "voice": "es-US-Chirp3-HD-Charon",
+ "verse_voice": "es-US-Chirp3-HD-Charon",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Josué 1:5-9",
+   "images": [
+    "cap01",
+    "cap13"
+   ],
+   "hook": "ESFUÉRZATE Y SÉ VALIENTE",
+   "interpretation": "Moisés había muerto y Josué tenía delante un río desbordado y un pueblo entero que guiar. Dios no le prometió que sería fácil; le prometió su presencia. Tres veces le repite: esfuérzate y sé valiente. El valor de Josué no venía de sí mismo, sino de saber que Dios estaría con él dondequiera que fuese."
+  },
+  {
+   "id": "short2",
+   "passage": "Josué 6:15-20",
+   "images": [
+    "cap06",
+    "cap02"
+   ],
+   "hook": "LOS MUROS DE JERICÓ",
+   "interpretation": "Siete días rodeando la ciudad en silencio. Ningún arma derribó los muros de Jericó; cayeron con el sonido de las trompetas y el grito de un pueblo que obedeció. A veces la victoria de Dios llega cuando dejamos de pelear a nuestra manera y caminamos confiando en su palabra."
+  },
+  {
+   "id": "short3",
+   "passage": "Josué 3:13-17",
+   "images": [
+    "cap03",
+    "cap04"
+   ],
+   "hook": "EL JORDÁN SE DETUVO",
+   "interpretation": "Era tiempo de siega y el Jordán iba crecido. Las aguas no se abrieron antes; se detuvieron cuando los pies de los sacerdotes tocaron el río. Muchas veces el camino de Dios se abre después del primer paso de fe, no antes."
+  },
+  {
+   "id": "short4",
+   "passage": "Josué 10:8-14",
+   "images": [
+    "cap10",
+    "cap11"
+   ],
+   "hook": "SOL, DETENTE",
+   "interpretation": "En medio de la batalla, Josué habló al Señor y el sol se detuvo sobre Gabaón. La Escritura dice que no hubo día como aquel, en que Dios atendió a la voz de un hombre. Nada es demasiado grande para el Dios que pelea por su pueblo."
+  },
+  {
+   "id": "short5",
+   "passage": "Josué 24:14-18",
+   "images": [
+    "cap24",
+    "cap23"
+   ],
+   "hook": "YO Y MI CASA",
+   "interpretation": "Ya anciano, Josué reunió a todo Israel en Siquem y les puso delante una decisión. No les impuso su fe; les mostró la suya: yo y mi casa serviremos a Jehová. Cada generación, cada familia, vuelve a elegir a quién servirá."
+  }
+ ]
+}
