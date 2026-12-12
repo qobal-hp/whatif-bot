@@ -65,6 +65,7 @@ jobs:
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
           python3 biblia/render.py "${{ inputs.script }}" "/tmp/assets/${{ inputs.images }}" "/tmp/assets/${{ inputs.music }}" /tmp/out "${{ inputs.max_chapters }}"
+          python3 biblia/append_promo.py /tmp/out/episode.mp4 biblia/promo/lampara_h.mp4  # Lámpara app promo at the end
           ls -la /tmp/out
       - uses: actions/upload-artifact@v4
         with:

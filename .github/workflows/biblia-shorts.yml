@@ -39,6 +39,7 @@ jobs:
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
           python3 biblia/make_shorts.py "${{ inputs.list }}" "/tmp/assets/${{ inputs.images }}" "/tmp/assets/${{ inputs.music }}" /tmp/out
+          for f in /tmp/out/short*.mp4; do python3 biblia/append_promo.py "$f" biblia/promo/lampara_v.mp4; done  # Lámpara app promo
           ls -la /tmp/out
       - uses: actions/upload-artifact@v4
         with:
