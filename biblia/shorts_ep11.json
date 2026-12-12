@@ -1,0 +1,59 @@
+{
+ "script": "biblia/jueces01_21.txt",
+ "voice": "es-US-Chirp3-HD-Gacrux",
+ "verse_voice": "es-US-Chirp3-HD-Gacrux",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Jueces 7:16-21",
+   "images": [
+    "cap07",
+    "cap06"
+   ],
+   "hook": "300 CONTRA UN EJÉRCITO",
+   "interpretation": "Dios redujo el ejército de Gedeón de treinta y dos mil a trescientos, para que nadie dijera que la victoria era suya. Cántaros, antorchas y trompetas contra un ejército innumerable. Cuando somos pocos y débiles, la gloria es claramente de Dios."
+  },
+  {
+   "id": "short2",
+   "passage": "Jueces 16:28-30",
+   "images": [
+    "cap16",
+    "cap15"
+   ],
+   "hook": "EL ÚLTIMO CLAMOR DE SANSÓN",
+   "interpretation": "Ciego, encadenado y humillado, Sansón hizo su oración más sincera: acuérdate de mí. Su fuerza nunca estuvo en su cabello, sino en el Dios que lo llamó. Aun después de nuestros peores errores, Dios escucha al que vuelve a clamar."
+  },
+  {
+   "id": "short3",
+   "passage": "Jueces 6:11-16",
+   "images": [
+    "cap06",
+    "cap05"
+   ],
+   "hook": "VARÓN ESFORZADO",
+   "interpretation": "Gedeón se escondía en un lagar para trillar el trigo. Tenía miedo. Pero el ángel lo saludó como varón esforzado y valiente. Dios no ve lo que somos en nuestro miedo, sino lo que seremos con él."
+  },
+  {
+   "id": "short4",
+   "passage": "Jueces 4:4-9",
+   "images": [
+    "cap04",
+    "cap05"
+   ],
+   "hook": "DÉBORA BAJO LA PALMERA",
+   "interpretation": "En una época sin rey ni orden, una mujer juzgaba a Israel bajo una palmera. Débora escuchaba a Dios y daba valor a otros. Barac no quiso ir a la batalla sin ella. A veces Dios usa la voz firme de una persona fiel para despertar a todo un pueblo."
+  },
+  {
+   "id": "short5",
+   "passage": "Jueces 14:5-9",
+   "images": [
+    "cap14",
+    "cap13"
+   ],
+   "hook": "SANSÓN Y EL LEÓN",
+   "interpretation": "Un león joven rugió contra Sansón en el camino, y el Espíritu de Dios vino sobre él. Más tarde encontró miel dentro del cadáver del león. De lo que parecía peligro, Dios sacó dulzura. Así obra con muchas de nuestras luchas."
+  }
+ ]
+}

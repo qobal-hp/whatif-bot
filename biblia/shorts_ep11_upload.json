@@ -1,0 +1,41 @@
+{
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [
+   "biblia",
+   "biblia en español",
+   "versículo",
+   "reina valera 1909",
+   "palabra de dios",
+   "shorts"
+  ],
+  "category": "27",
+  "language": "es",
+  "channel_title": "Sleep with Bible",
+  "long_url": "LONG_URL",
+  "shorts_description": "Lectura de la Biblia Reina-Valera 1909 con música suave. 🙏\n\n#biblia #shorts #palabradedios"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "youtube_title": "300 hombres, cántaros y antorchas: la victoria de Gedeón | Jueces 7:16-21 #shorts"
+  },
+  {
+   "id": "short2",
+   "youtube_title": "Acuérdate de mí: la última oración de Sansón | Jueces 16:28-30 #shorts"
+  },
+  {
+   "id": "short3",
+   "youtube_title": "Dios llamó valiente a un hombre escondido | Jueces 6:11-16 #shorts"
+  },
+  {
+   "id": "short4",
+   "youtube_title": "Débora, la jueza que guió a Israel | Jueces 4:4-9 #shorts"
+  },
+  {
+   "id": "short5",
+   "youtube_title": "Sansón despedazó un león con sus manos | Jueces 14:5-9 #shorts"
+  }
+ ]
+}
