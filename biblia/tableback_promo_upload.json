@@ -1,0 +1,26 @@
+{
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [
+   "biblia",
+   "biblia en español",
+   "versículo",
+   "reina valera 1909",
+   "palabra de dios",
+   "shorts"
+  ],
+  "category": "27",
+  "language": "en",
+  "channel_title": "Sleep with Bible",
+  "long_url": "https://tableback.app",
+  "shorts_description": "Tableback: shift swaps, clock-in and staff availability for restaurants, in your team's own language.\n\n#shorts #restaurant #tableback",
+  "long_label": "📲 Tableback"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "youtube_title": "6 AM. Someone calls out sick. | Tableback #shorts"
+  }
+ ]
+}
