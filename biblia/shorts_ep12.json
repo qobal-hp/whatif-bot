@@ -1,0 +1,59 @@
+{
+ "script": "biblia/rut_1samuel01_12.txt",
+ "voice": "es-US-Chirp3-HD-Charon",
+ "verse_voice": "es-US-Chirp3-HD-Charon",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Rut 1:15-18",
+   "images": [
+    "cap01",
+    "cap02"
+   ],
+   "hook": "TU DIOS SERÁ MI DIOS",
+   "interpretation": "Rut no tenía obligación de quedarse. Era extranjera, viuda y pobre, y Noemí no tenía nada que ofrecerle. Aun así eligió el amor fiel. De esta mujer moabita nacería el linaje del rey David y, siglos después, de Jesús."
+  },
+  {
+   "id": "short2",
+   "passage": "Rut 2:8-12",
+   "images": [
+    "cap02",
+    "cap03"
+   ],
+   "hook": "BAJO SUS ALAS",
+   "interpretation": "Booz vio a una extranjera recogiendo espigas y la protegió. No por obligación, sino porque había oído de su bondad hacia Noemí. Rut había venido a refugiarse bajo las alas del Dios de Israel, y Dios la cubrió por medio de un hombre generoso."
+  },
+  {
+   "id": "short3",
+   "passage": "Primero de Samuel 1:10-17",
+   "images": [
+    "cap05",
+    "cap06"
+   ],
+   "hook": "LA ORACIÓN DE ANA",
+   "interpretation": "Ana oraba en silencio; solo se movían sus labios. El sacerdote pensó que estaba ebria. Pero ella derramaba su alma delante de Dios. No hay oración demasiado callada ni dolor demasiado profundo para que Dios lo escuche."
+  },
+  {
+   "id": "short4",
+   "passage": "Primero de Samuel 3:7-10",
+   "images": [
+    "cap07",
+    "cap06"
+   ],
+   "hook": "HABLA, QUE TU SIERVO OYE",
+   "interpretation": "Samuel era un niño y todavía no conocía la voz del Señor. Tres veces corrió hacia Elí. Hasta que aprendió a responder: habla, que tu siervo oye. Escuchar a Dios empieza muchas veces en el silencio de la noche."
+  },
+  {
+   "id": "short5",
+   "passage": "Primero de Samuel 7:9-12",
+   "images": [
+    "cap11",
+    "cap10"
+   ],
+   "hook": "EBENEZER",
+   "interpretation": "Después de la victoria, Samuel levantó una piedra y la llamó Ebenezer: hasta aquí nos ayudó Jehová. Cada vida necesita sus piedras de memoria, para recordar en los días difíciles que Dios ya nos sostuvo antes."
+  }
+ ]
+}

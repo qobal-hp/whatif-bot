@@ -1,0 +1,41 @@
+{
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [
+   "biblia",
+   "biblia en español",
+   "versículo",
+   "reina valera 1909",
+   "palabra de dios",
+   "shorts"
+  ],
+  "category": "27",
+  "language": "es",
+  "channel_title": "Sleep with Bible",
+  "long_url": "LONG_URL",
+  "shorts_description": "Lectura de la Biblia Reina-Valera 1909 con música suave. 🙏\n\n#biblia #shorts #palabradedios"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "youtube_title": "Tu pueblo será mi pueblo: la promesa de Rut | Rut 1:15-18 #shorts"
+  },
+  {
+   "id": "short2",
+   "youtube_title": "Booz y Rut en los campos de Belén | Rut 2:8-12 #shorts"
+  },
+  {
+   "id": "short3",
+   "youtube_title": "Ana oraba sin voz y Dios la escuchó | 1 Samuel 1:10-17 #shorts"
+  },
+  {
+   "id": "short4",
+   "youtube_title": "Habla, Señor, que tu siervo oye | 1 Samuel 3:7-10 #shorts"
+  },
+  {
+   "id": "short5",
+   "youtube_title": "Hasta aquí nos ayudó Dios: la piedra de Ebenezer | 1 Samuel 7:9-12 #shorts"
+  }
+ ]
+}
