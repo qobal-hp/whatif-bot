@@ -1,0 +1,59 @@
+{
+ "script": "biblia/1samuel13_31.txt",
+ "voice": "es-US-Chirp3-HD-Gacrux",
+ "verse_voice": "es-US-Chirp3-HD-Gacrux",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Primero de Samuel 17:45-49",
+   "images": [
+    "cap05",
+    "cap04"
+   ],
+   "hook": "DAVID CONTRA GOLIAT",
+   "interpretation": "Goliat venía con espada, lanza y escudo. David venía en el nombre del Señor. No ganó por ser más fuerte, sino porque sabía de quién era la batalla. Los gigantes de nuestra vida no se miden por su tamaño, sino frente al tamaño de Dios."
+  },
+  {
+   "id": "short2",
+   "passage": "Primero de Samuel 16:6-12",
+   "images": [
+    "cap04",
+    "cap03"
+   ],
+   "hook": "DIOS MIRA EL CORAZÓN",
+   "interpretation": "Samuel pensó que el rey sería el hermano más alto. Pero Dios le dijo: el hombre mira lo que está delante de sus ojos, mas el Señor mira el corazón. El elegido estaba en el campo, cuidando ovejas, olvidado por todos menos por Dios."
+  },
+  {
+   "id": "short3",
+   "passage": "Primero de Samuel 24:8-12",
+   "images": [
+    "cap12",
+    "cap11"
+   ],
+   "hook": "PUDO MATARLO Y NO LO HIZO",
+   "interpretation": "En la cueva de En-gadi, David tuvo a Saúl en sus manos. Sus hombres le decían que era su oportunidad. Pero David solo cortó un borde del manto y se negó a tocar al ungido del Señor. La verdadera fuerza a veces es no vengarse."
+  },
+  {
+   "id": "short4",
+   "passage": "Primero de Samuel 18:1-4",
+   "images": [
+    "cap06",
+    "cap08"
+   ],
+   "hook": "UNA AMISTAD COMO SU ALMA",
+   "interpretation": "Jonatán era el heredero del trono, y aun así amó a David como a su propia alma. Le dio su manto, su espada y su arco. Una amistad que no compite, sino que sostiene, es uno de los regalos más grandes que Dios puede darnos."
+  },
+  {
+   "id": "short5",
+   "passage": "Primero de Samuel 30:3-8",
+   "images": [
+    "cap18",
+    "cap15"
+   ],
+   "hook": "SE FORTALECIÓ EN DIOS",
+   "interpretation": "Siclag en cenizas, las familias cautivas, y sus propios hombres hablando de apedrearlo. David lloró hasta no tener más fuerzas. Pero entonces se fortaleció en el Señor su Dios. Cuando todo se derrumba, todavía podemos volvernos a él."
+  }
+ ]
+}
