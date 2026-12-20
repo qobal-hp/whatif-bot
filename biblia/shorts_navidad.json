@@ -1,0 +1,59 @@
+{
+ "script": "biblia/navidad.txt",
+ "voice": "es-US-Chirp3-HD-Charon",
+ "verse_voice": "es-US-Chirp3-HD-Charon",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Lucas 2:8-14",
+   "images": [
+    "cap09",
+    "cap10"
+   ],
+   "hook": "GLORIA EN LAS ALTURAS",
+   "interpretation": "La primera noticia de la Navidad no fue para reyes ni sacerdotes, sino para pastores en el campo, de noche, trabajando. Dios anunció el nacimiento de su Hijo a los sencillos. Paz en la tierra a los hombres: ese era el mensaje entonces, y sigue siéndolo hoy."
+  },
+  {
+   "id": "short2",
+   "passage": "Lucas 1:26-33",
+   "images": [
+    "cap04",
+    "cap05"
+   ],
+   "hook": "NO TEMAS, MARÍA",
+   "interpretation": "María era una joven sencilla de Nazaret. El ángel le dijo: no temas, has hallado gracia delante de Dios. Ella no entendía todo, pero respondió con fe. La Navidad empezó con un sí humilde y valiente."
+  },
+  {
+   "id": "short3",
+   "passage": "Mateo 2:9-11",
+   "images": [
+    "cap12",
+    "cap13"
+   ],
+   "hook": "LOS MAGOS Y LA ESTRELLA",
+   "interpretation": "Hombres sabios viajaron desde lejos siguiendo una estrella. Cuando encontraron al niño, se postraron y le ofrecieron oro, incienso y mirra. Los que buscan a Dios de verdad terminan siempre de rodillas, con lo mejor que tienen."
+  },
+  {
+   "id": "short4",
+   "passage": "Isaías 9:2-7",
+   "images": [
+    "cap01",
+    "cap08"
+   ],
+   "hook": "UN NIÑO NOS ES NACIDO",
+   "interpretation": "Setecientos años antes de Belén, Isaías vio una gran luz en medio de la oscuridad. Un niño, un hijo, Admirable Consejero, Dios fuerte, Príncipe de paz. La Navidad es la promesa cumplida de que la oscuridad no tiene la última palabra."
+  },
+  {
+   "id": "short5",
+   "passage": "Juan 1:1-5",
+   "images": [
+    "cap15",
+    "cap14"
+   ],
+   "hook": "EL VERBO SE HIZO CARNE",
+   "interpretation": "Juan no empieza con un pesebre, sino con la eternidad: en el principio era el Verbo. Aquel por quien todo fue hecho se hizo pequeño, se hizo uno de nosotros. Esa es la maravilla de la Navidad: la luz vino a las tinieblas."
+  }
+ ]
+}

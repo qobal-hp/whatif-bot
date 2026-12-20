@@ -1,0 +1,41 @@
+{
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": [
+   "biblia",
+   "biblia en español",
+   "versículo",
+   "reina valera 1909",
+   "palabra de dios",
+   "shorts"
+  ],
+  "category": "27",
+  "language": "es",
+  "channel_title": "Sleep with Bible",
+  "long_url": "LONG_URL",
+  "shorts_description": "Lectura de la Biblia Reina-Valera 1909 con música suave. 🙏\n\n#biblia #shorts #palabradedios"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "youtube_title": "El anuncio de los ángeles a los pastores | Lucas 2:8-14 #navidad #shorts"
+  },
+  {
+   "id": "short2",
+   "youtube_title": "El ángel Gabriel visita a María | Lucas 1:26-33 #navidad #shorts"
+  },
+  {
+   "id": "short3",
+   "youtube_title": "Los magos de oriente adoran al niño | Mateo 2:9-11 #navidad #shorts"
+  },
+  {
+   "id": "short4",
+   "youtube_title": "Un niño nos es nacido: la profecía de Isaías | Isaías 9:2-7 #navidad #shorts"
+  },
+  {
+   "id": "short5",
+   "youtube_title": "En el principio era el Verbo | Juan 1:1-5 #navidad #shorts"
+  }
+ ]
+}
