@@ -12,6 +12,10 @@ U = ("uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece cator
 
 
 def words(n):
+    if n == 100:
+        return "cien"
+    if n > 100:
+        return "ciento " + words(n - 100)
     if n < 30:
         return U[n - 1]
     tens = {30: "treinta", 40: "cuarenta", 50: "cincuenta", 60: "sesenta", 70: "setenta", 80: "ochenta",

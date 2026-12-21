@@ -27,7 +27,11 @@ def spanish_number(words):
     words = words.strip()
     if words in NUMS:
         return NUMS.index(words) + 1
-    tens = {"treinta": 30, "cuarenta": 40, "cincuenta": 50}
+    if words == "cien":
+        return 100
+    if words.startswith("ciento "):
+        return 100 + spanish_number(words[7:])
+    tens = {"treinta": 30, "cuarenta": 40, "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90}
     parts = words.split(" y ")
     return tens[parts[0]] + (NUMS.index(parts[1]) + 1 if len(parts) > 1 else 0)
 
