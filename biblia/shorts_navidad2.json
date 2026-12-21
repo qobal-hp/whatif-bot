@@ -1,0 +1,59 @@
+{
+ "script": "biblia/navidad2.txt",
+ "voice": "es-US-Chirp3-HD-Gacrux",
+ "verse_voice": "es-US-Chirp3-HD-Gacrux",
+ "rate": 0.8,
+ "end_card": "▶ Lectura completa\\N{\\r}en el enlace del video",
+ "shorts": [
+  {
+   "id": "short1",
+   "passage": "Génesis 3:14-15",
+   "images": [
+    "cap01",
+    "cap02"
+   ],
+   "hook": "LA PRIMERA PROMESA",
+   "interpretation": "Apenas había entrado el pecado en el mundo cuando Dios ya anunció la salvación: la simiente de la mujer heriría la cabeza de la serpiente. La primera promesa de la Navidad se dio en el Edén, en el momento más oscuro de la humanidad."
+  },
+  {
+   "id": "short2",
+   "passage": "Isaías 53:3-6",
+   "images": [
+    "cap09",
+    "cap15"
+   ],
+   "hook": "HERIDO POR NOSOTROS",
+   "interpretation": "Setecientos años antes, Isaías describió a un siervo despreciado, herido por nuestras rebeliones. El niño de Belén vino para cargar lo que nosotros no podíamos. La Navidad y la cruz son parte de la misma historia de amor."
+  },
+  {
+   "id": "short3",
+   "passage": "Zacarías 9:9-10",
+   "images": [
+    "cap12",
+    "cap11"
+   ],
+   "hook": "TU REY VIENE HUMILDE",
+   "interpretation": "El rey prometido no llegaría en carro de guerra, sino humilde, montado sobre un pollino. Así también nació: no en un palacio, sino en un pesebre. El Dios de la Navidad se acerca a nosotros con humildad."
+  },
+  {
+   "id": "short4",
+   "passage": "Gálatas 4:4-7",
+   "images": [
+    "cap14",
+    "cap13"
+   ],
+   "hook": "EL CUMPLIMIENTO DEL TIEMPO",
+   "interpretation": "Ninguna promesa llegó tarde. Cuando vino el cumplimiento del tiempo, Dios envió a su Hijo. Y no solo para salvarnos, sino para hacernos hijos. La Navidad es Dios cumpliendo su palabra exactamente a su tiempo."
+  },
+  {
+   "id": "short5",
+   "passage": "Apocalipsis 21:3-5",
+   "images": [
+    "cap16",
+    "cap15"
+   ],
+   "hook": "HE AQUÍ, YO HAGO NUEVAS TODAS LAS COSAS",
+   "interpretation": "La historia que empezó en Belén termina con Dios habitando con su pueblo para siempre. No habrá más llanto ni dolor. El niño del pesebre es el mismo que un día hará nuevas todas las cosas."
+  }
+ ]
+}
